@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 794px 1123px; margin: 0; }
+  :root { --c-bg: #ffffff; --c-accent: #92761f; --c-text: #151513; --c-muted: #7e7c74; --c-mid: #4e4732; }
+  html, body { margin: 0; padding: 0; width: 794px; height: 1123px; background: var(--c-bg); color: var(--c-text);
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif; }
+  @media screen {
+    html { height: auto; display: flex; justify-content: center; min-height: 100vh; background: #e8e8e8; }
+    body { transform-origin: top center; scale: min(1, calc(100vw / 794), calc(100vh / 1123)); margin: 0 auto; box-shadow: 0 0 60px rgba(0,0,0,0.15); }
+  }
+  .cover { position: relative; width: 794px; height: 1123px; border: none; outline: none; box-shadow: none; }
+  .layer-1 { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
+  .layer-2 { position: absolute; inset: 0; z-index: 2; }
+  .layer-3 { position: absolute; inset: 0; z-index: 3; }
+  .anchor { position: absolute; left: 95px; top: 112px; height: 899px; width: 6px; background: var(--c-mid); }
+  .kicker { position: absolute; left: 158px; top: 168px; width: 520px; font-size: 16pt; letter-spacing: 3px; text-transform: uppercase; opacity: 0.6; font-weight: 400; }
+  .title { position: absolute; left: 158px; top: 330px; width: 540px; font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-weight: 900; font-size: 54pt; line-height: 1.15; color: var(--c-text); }
+  .subtitle { position: absolute; left: 158px; top: 430px; width: 540px; font-size: 21pt; font-weight: 300; color: var(--c-text); }
+  .summary { position: absolute; left: 158px; top: 561px; width: 476px; font-size: 16pt; line-height: 1.6; color: var(--c-muted); }
+  .meta { position: absolute; left: 158px; top: 842px; width: 540px; font-size: 17pt; line-height: 1.5; color: var(--c-text); }
+  .meta span { display: block; }
+  .meta .muted { color: var(--c-muted); font-size: 15pt; }
+  .footer { position: absolute; left: 158px; top: 1011px; width: 560px; font-size: 14pt; letter-spacing: 3px; text-transform: uppercase; opacity: 0.6; }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="layer-1">
+      <svg width="794" height="1123" viewBox="0 0 794 1123" xmlns="http://www.w3.org/2000/svg">
+        <defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#000000" stroke-opacity="0.02" stroke-width="0.5"/></pattern></defs>
+        <rect width="794" height="1123" fill="url(#grid)"/>
+      </svg>
+    </div>
+    <div class="layer-2"><div class="anchor"></div></div>
+    <div class="layer-3">
+      <div class="kicker">Investigation report - synthetic data</div>
+      <div class="title">Carl Bishop</div>
+      <div class="subtitle">Network relationship analysis, record P-009</div>
+      <div class="summary">This sample report documents the entities, relationships, shortest paths and community structure recorded for person P-009 in the Crime Network Analysis database. Every person, organization, incident and record it refers to is fictional.</div>
+      <div class="meta">
+        <span>Prepared by the investigator demo account</span>
+        <span>Generated 26 December 2026</span>
+        <span class="muted">90 entities, 204 relationships, 7 communities (louvain algorithm)</span>
+      </div>
+      <div class="footer">Decision support only - not proof of criminal activity</div>
+    </div>
+  </div>
+</body>
+</html>

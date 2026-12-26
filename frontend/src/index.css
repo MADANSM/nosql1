@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-navy-950 text-slate-200 antialiased;
+}
+
+/* Scrollbars that match the dark theme */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2b3341;
+  border-radius: 8px;
+  border: 2px solid #0b1220;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #3a4557;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-charcoal-600/80 bg-navy-800/80 shadow-card backdrop-blur-sm;
+  }
+  .card-hover {
+    @apply transition duration-200 hover:border-accent/40 hover:shadow-glow;
+  }
+  .input {
+    @apply w-full rounded-lg border border-charcoal-600 bg-charcoal-800 px-3 py-2 text-sm text-slate-100 placeholder-slate-500 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/30;
+  }
+  .label {
+    @apply mb-1 block text-xs font-medium uppercase tracking-wide text-slate-400;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-accent/40 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-white hover:bg-accent-deep;
+  }
+  .btn-secondary {
+    @apply btn border border-charcoal-500 bg-charcoal-700 text-slate-200 hover:border-accent/50 hover:bg-charcoal-600;
+  }
+  .btn-danger {
+    @apply btn border border-red-500/40 bg-red-500/10 text-red-300 hover:bg-red-500/20;
+  }
+  .btn-ghost {
+    @apply btn text-slate-300 hover:bg-charcoal-700 hover:text-white;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium;
+  }
+  .table-th {
+    @apply px-3 py-2.5 text-left text-[11px] font-semibold uppercase tracking-wider text-slate-400;
+  }
+  .table-td {
+    @apply px-3 py-2.5 text-sm text-slate-200;
+  }
+  .table-row {
+    @apply border-t border-charcoal-600/60 transition-colors hover:bg-charcoal-800/70;
+  }
+  .sidebar-item {
+    @apply flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition hover:bg-charcoal-700 hover:text-white;
+  }
+  .sidebar-item-active {
+    @apply bg-accent/15 text-accent-soft shadow-[inset_3px_0_0_0_#3b82f6] hover:bg-accent/15 hover:text-accent-soft;
+  }
+  .stat-value {
+    @apply text-2xl font-semibold tabular-nums text-white;
+  }
+  .stat-label {
+    @apply text-xs font-medium uppercase tracking-wider text-slate-400;
+  }
+}

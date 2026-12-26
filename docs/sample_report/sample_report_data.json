@@ -1,0 +1,5235 @@
+{
+  "dashboard": {
+    "totals": {
+      "entities": 90,
+      "persons": 24,
+      "organizations": 6,
+      "incidents": 14,
+      "locations": 16,
+      "vehicles": 6,
+      "phone_numbers": 11,
+      "evidence": 13,
+      "relationships": 204
+    },
+    "by_label": [
+      {
+        "label": "Person",
+        "count": 24
+      },
+      {
+        "label": "Location",
+        "count": 16
+      },
+      {
+        "label": "Incident",
+        "count": 14
+      },
+      {
+        "label": "Evidence",
+        "count": 13
+      },
+      {
+        "label": "PhoneNumber",
+        "count": 11
+      },
+      {
+        "label": "Organization",
+        "count": 6
+      },
+      {
+        "label": "Vehicle",
+        "count": 6
+      }
+    ],
+    "relationship_types": [
+      {
+        "type": "LOCATED_AT",
+        "count": 44
+      },
+      {
+        "type": "INVOLVED_IN",
+        "count": 41
+      },
+      {
+        "type": "KNOWS",
+        "count": 36
+      },
+      {
+        "type": "CONNECTED_TO",
+        "count": 22
+      },
+      {
+        "type": "MEMBER_OF",
+        "count": 21
+      },
+      {
+        "type": "LINKED_TO_EVIDENCE",
+        "count": 21
+      },
+      {
+        "type": "USED_VEHICLE",
+        "count": 10
+      },
+      {
+        "type": "ASSOCIATED_WITH",
+        "count": 9
+      }
+    ],
+    "incident_statuses": [
+      {
+        "status": "closed",
+        "count": 6
+      },
+      {
+        "status": "under_investigation",
+        "count": 6
+      },
+      {
+        "status": "open",
+        "count": 2
+      }
+    ],
+    "incident_categories": [
+      {
+        "category": "Smuggling",
+        "count": 3
+      },
+      {
+        "category": "Fraud",
+        "count": 3
+      },
+      {
+        "category": "Burglary",
+        "count": 2
+      },
+      {
+        "category": "Money Laundering",
+        "count": 2
+      },
+      {
+        "category": "Drug Distribution",
+        "count": 1
+      },
+      {
+        "category": "Handling Stolen Property",
+        "count": 1
+      },
+      {
+        "category": "Forgery",
+        "count": 1
+      },
+      {
+        "category": "Assault",
+        "count": 1
+      }
+    ],
+    "persons_by_status": [
+      {
+        "status": "under_investigation",
+        "count": 10
+      },
+      {
+        "status": "person_of_interest",
+        "count": 10
+      },
+      {
+        "status": "cleared",
+        "count": 2
+      },
+      {
+        "status": "witness",
+        "count": 2
+      }
+    ],
+    "districts": [
+      {
+        "district": "Harborside",
+        "entities": 12,
+        "links": 12,
+        "lat": 41.70966666666667,
+        "lng": -71.21275,
+        "examples": [
+          "Port Haven Container Terminal",
+          "Warehouse 14, Dock Road",
+          "Harborside Pier 7"
+        ]
+      },
+      {
+        "district": "Riverside",
+        "entities": 10,
+        "links": 10,
+        "lat": 41.7023,
+        "lng": -71.1677,
+        "examples": [
+          "Riverside Business Park",
+          "Corvin Consulting, Suite 305"
+        ]
+      },
+      {
+        "district": "Old Town",
+        "entities": 5,
+        "links": 5,
+        "lat": 41.7278,
+        "lng": -71.2266,
+        "examples": [
+          "Old Town Arcade",
+          "Safe house, 48 Larch Street"
+        ]
+      },
+      {
+        "district": "North Quarter",
+        "entities": 4,
+        "links": 4,
+        "lat": 41.7425,
+        "lng": -71.18350000000001,
+        "examples": [
+          "North Quarter Market",
+          "Reyes Residence"
+        ]
+      },
+      {
+        "district": "Eastgate",
+        "entities": 4,
+        "links": 4,
+        "lat": 41.757,
+        "lng": -71.157,
+        "examples": [
+          "Tran Resale Shop"
+        ]
+      },
+      {
+        "district": "Westbrook",
+        "entities": 4,
+        "links": 4,
+        "lat": 41.6865,
+        "lng": -71.1925,
+        "examples": [
+          "Westbrook Bus Station",
+          "Westbrook Community Center"
+        ]
+      },
+      {
+        "district": "Millbrook",
+        "entities": 3,
+        "links": 3,
+        "lat": 41.735,
+        "lng": -71.149,
+        "examples": [
+          "Millbrook Gym"
+        ]
+      },
+      {
+        "district": "Outskirts",
+        "entities": 2,
+        "links": 2,
+        "lat": 41.771,
+        "lng": -71.24,
+        "examples": [
+          "Route 9 Interchange Checkpoint"
+        ]
+      }
+    ],
+    "recent": [
+      {
+        "id": "INC-2026-014",
+        "label": "Incident",
+        "name": "Search of Silverline Logistics office",
+        "properties": {
+          "date": "2026-06-10",
+          "notes": "Forensic accounting in progress.",
+          "created_at": "2026-11-19T11:15:00",
+          "description": "Financial records and a handwritten ledger were seized from the Silverline Logistics office. The external accountant was interviewed as a witness.",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2026-014",
+          "category": "Money Laundering",
+          "title": "Search of Silverline Logistics office",
+          "data_source": "synthetic",
+          "status": "under_investigation"
+        },
+        "degree": 7
+      },
+      {
+        "id": "P-024",
+        "label": "Person",
+        "name": "Bethany Cole",
+        "properties": {
+          "aliases": [],
+          "notes": "Witness to the Old Town Arcade burglary. Resides at Harborside Residences, Block C. Identity details restricted.",
+          "name": "Bethany Cole",
+          "created_at": "2026-11-18T13:45:00",
+          "fictional": true,
+          "sensitivity": "sensitive",
+          "id": "P-024",
+          "data_source": "synthetic",
+          "age": 34,
+          "status": "witness"
+        },
+        "degree": 3
+      },
+      {
+        "id": "INC-2026-013",
+        "label": "Incident",
+        "name": "Vehicle stop at Route 9 interchange",
+        "properties": {
+          "date": "2026-04-22",
+          "notes": "Goods seized.",
+          "created_at": "2026-11-17T09:30:00",
+          "description": "A Silverline Logistics truck was stopped at a checkpoint. Toll camera stills show the same truck at the container terminal on earlier dates.",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2026-013",
+          "category": "Smuggling",
+          "title": "Vehicle stop at Route 9 interchange",
+          "data_source": "synthetic",
+          "status": "closed"
+        },
+        "degree": 5
+      },
+      {
+        "id": "INC-2026-012",
+        "label": "Incident",
+        "name": "Charity fundraiser recruitment scheme",
+        "properties": {
+          "date": "2026-03-15",
+          "notes": "Active investigation; access restricted.",
+          "created_at": "2026-11-16T15:00:00",
+          "fictional": true,
+          "description": "A person used a community charity event to approach attendees with offers of paid courier work. Staff reported the approach to investigators.",
+          "sensitivity": "sensitive",
+          "id": "INC-2026-012",
+          "category": "Fraud",
+          "title": "Charity fundraiser recruitment scheme",
+          "data_source": "synthetic",
+          "status": "open"
+        },
+        "degree": 4
+      },
+      {
+        "id": "P-023",
+        "label": "Person",
+        "name": "Alan Reyes",
+        "properties": {
+          "aliases": [],
+          "notes": "Father of Jamal Reyes. Shares a residence; cleared after interview. Included to show that a family or address link is not evidence of involvement.",
+          "name": "Alan Reyes",
+          "created_at": "2026-11-15T09:05:00",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "P-023",
+          "data_source": "synthetic",
+          "age": 61,
+          "status": "cleared"
+        },
+        "degree": 2
+      },
+      {
+        "id": "P-022",
+        "label": "Person",
+        "name": "Karen Mott",
+        "properties": {
+          "aliases": [],
+          "notes": "Shipping clerk at Silverline Logistics. Witness in the charity fundraiser case; no indication of involvement.",
+          "name": "Karen Mott",
+          "created_at": "2026-11-15T09:00:00",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "P-022",
+          "data_source": "synthetic",
+          "age": 39,
+          "status": "witness"
+        },
+        "degree": 5
+      },
+      {
+        "id": "ORG-06",
+        "label": "Organization",
+        "name": "Millbrook Community Trust",
+        "properties": {
+          "notes": "Legitimate charity operating Westbrook Community Center. Listed only because its premises were misused in INC-012.",
+          "org_type": "community_organization",
+          "name": "Millbrook Community Trust",
+          "created_at": "2026-11-14T12:00:00",
+          "fictional": true,
+          "id": "ORG-06",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 4
+      },
+      {
+        "id": "INC-2026-011",
+        "label": "Incident",
+        "name": "Prepaid phone cloning probe",
+        "properties": {
+          "date": "2026-02-08",
+          "notes": "Telecom records requested.",
+          "created_at": "2026-11-13T10:20:00",
+          "description": "Calls to a cloned prepaid number were traced to Riverside Business Park. The cloned handset had also been used in an earlier smuggling case.",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2026-011",
+          "category": "Fraud",
+          "title": "Prepaid phone cloning probe",
+          "data_source": "synthetic",
+          "status": "open"
+        },
+        "degree": 4
+      }
+    ],
+    "connection": {
+      "avg_degree": 4.53,
+      "max_degree": 12,
+      "isolated_nodes": 0,
+      "most_connected": [
+        {
+          "id": "ORG-03",
+          "label": "Organization",
+          "name": "Silverline Logistics",
+          "properties": {
+            "notes": "Freight company documented as a front for moving contraband.",
+            "org_type": "front_company",
+            "name": "Silverline Logistics",
+            "created_at": "2026-11-02T10:10:00",
+            "fictional": true,
+            "id": "ORG-03",
+            "data_source": "synthetic",
+            "status": "active"
+          },
+          "degree": 12
+        },
+        {
+          "id": "P-001",
+          "label": "Person",
+          "name": "Victor Kade",
+          "properties": {
+            "notes": "Documented as the principal coordinator of the Harbor Syndicate. Known to communicate through intermediaries.",
+            "aliases": [
+              "The Broker",
+              "V.K."
+            ],
+            "name": "Victor Kade",
+            "fictional": true,
+            "created_at": "2026-11-03T09:15:00",
+            "sensitivity": "sensitive",
+            "id": "P-001",
+            "data_source": "synthetic",
+            "age": 52,
+            "status": "under_investigation"
+          },
+          "degree": 11
+        },
+        {
+          "id": "P-003",
+          "label": "Person",
+          "name": "Tobias Renn",
+          "properties": {
+            "notes": "Financial handler; also acts as a finance consultant for Silverline Logistics.",
+            "aliases": [],
+            "name": "Tobias Renn",
+            "fictional": true,
+            "created_at": "2026-11-03T09:25:00",
+            "sensitivity": "standard",
+            "id": "P-003",
+            "data_source": "synthetic",
+            "age": 45,
+            "status": "under_investigation"
+          },
+          "degree": 11
+        },
+        {
+          "id": "P-005",
+          "label": "Person",
+          "name": "Mira Voss",
+          "properties": {
+            "notes": "Frequent courier between the container terminal and the warehouse.",
+            "aliases": [],
+            "name": "Mira Voss",
+            "fictional": true,
+            "created_at": "2026-11-04T10:12:00",
+            "sensitivity": "standard",
+            "id": "P-005",
+            "data_source": "synthetic",
+            "age": 27,
+            "status": "person_of_interest"
+          },
+          "degree": 11
+        },
+        {
+          "id": "P-016",
+          "label": "Person",
+          "name": "Ruth Kessler",
+          "properties": {
+            "notes": "Recruits cash couriers. Used a community charity event to approach potential recruits.",
+            "aliases": [
+              "Ms. K"
+            ],
+            "name": "Ruth Kessler",
+            "fictional": true,
+            "created_at": "2026-11-10T14:12:00",
+            "sensitivity": "standard",
+            "id": "P-016",
+            "data_source": "synthetic",
+            "age": 47,
+            "status": "person_of_interest"
+          },
+          "degree": 11
+        },
+        {
+          "id": "ORG-01",
+          "label": "Organization",
+          "name": "Harbor Syndicate",
+          "properties": {
+            "notes": "Principal smuggling and distribution network in Port Haven.",
+            "org_type": "criminal_network",
+            "name": "Harbor Syndicate",
+            "created_at": "2026-11-02T10:00:00",
+            "fictional": true,
+            "id": "ORG-01",
+            "data_source": "synthetic",
+            "status": "active"
+          },
+          "degree": 10
+        }
+      ]
+    }
+  },
+  "node": {
+    "entity": {
+      "id": "P-009",
+      "label": "Person",
+      "name": "Carl Bishop",
+      "properties": {
+        "notes": "Street-level distributor in the North Quarter.",
+        "aliases": [
+          "C.B."
+        ],
+        "name": "Carl Bishop",
+        "fictional": true,
+        "created_at": "2026-11-05T08:51:00",
+        "id": "P-009",
+        "sensitivity": "standard",
+        "data_source": "synthetic",
+        "age": 24,
+        "status": "person_of_interest"
+      },
+      "degree": 7
+    },
+    "in_graph": true,
+    "degree": 7,
+    "degree_centrality": 0.0787,
+    "betweenness": 0.0237,
+    "degree_rank": 16,
+    "betweenness_rank": 40,
+    "community": {
+      "id": 4,
+      "size": 14
+    },
+    "clustering": 0.381,
+    "density": 0.0509,
+    "disclaimer": "Centrality and community scores describe how the documented graph is wired. A high score means an entity is well connected in the records, not that the person is guilty of anything. Use these metrics to prioritise further investigation, never as proof of criminal activity."
+  },
+  "communities": {
+    "engine": "gds",
+    "note": null,
+    "algorithm": "louvain",
+    "count": 7,
+    "modularity": 0.6379,
+    "communities": [
+      {
+        "id": 1,
+        "size": 19,
+        "label_counts": {
+          "Person": 5,
+          "Evidence": 4,
+          "Incident": 3,
+          "Location": 3,
+          "Vehicle": 2,
+          "Organization": 1,
+          "PhoneNumber": 1
+        },
+        "core": {
+          "id": "ORG-03",
+          "label": "Organization",
+          "name": "Silverline Logistics",
+          "properties": {
+            "notes": "Freight company documented as a front for moving contraband.",
+            "org_type": "front_company",
+            "name": "Silverline Logistics",
+            "created_at": "2026-11-02T10:10:00",
+            "fictional": true,
+            "id": "ORG-03",
+            "data_source": "synthetic",
+            "status": "active"
+          },
+          "degree": 12,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "ORG-03",
+            "label": "Organization",
+            "name": "Silverline Logistics",
+            "properties": {
+              "notes": "Freight company documented as a front for moving contraband.",
+              "org_type": "front_company",
+              "name": "Silverline Logistics",
+              "created_at": "2026-11-02T10:10:00",
+              "fictional": true,
+              "id": "ORG-03",
+              "data_source": "synthetic",
+              "status": "active"
+            },
+            "degree": 12,
+            "score": 0.0
+          },
+          {
+            "id": "P-003",
+            "label": "Person",
+            "name": "Tobias Renn",
+            "properties": {
+              "notes": "Financial handler; also acts as a finance consultant for Silverline Logistics.",
+              "aliases": [],
+              "name": "Tobias Renn",
+              "fictional": true,
+              "created_at": "2026-11-03T09:25:00",
+              "sensitivity": "standard",
+              "id": "P-003",
+              "data_source": "synthetic",
+              "age": 45,
+              "status": "under_investigation"
+            },
+            "degree": 11,
+            "score": 0.0
+          },
+          {
+            "id": "P-012",
+            "label": "Person",
+            "name": "Gerald Lund",
+            "properties": {
+              "notes": "Owner of Silverline Logistics. Long-standing acquaintance of Victor Kade.",
+              "aliases": [
+                "G.L."
+              ],
+              "name": "Gerald Lund",
+              "fictional": true,
+              "created_at": "2026-11-06T11:30:00",
+              "sensitivity": "standard",
+              "id": "P-012",
+              "data_source": "synthetic",
+              "age": 58,
+              "status": "under_investigation"
+            },
+            "degree": 8,
+            "score": 0.0
+          },
+          {
+            "id": "P-013",
+            "label": "Person",
+            "name": "Sophie Lund",
+            "properties": {
+              "notes": "Office manager at Silverline Logistics and registered keeper of company vehicles.",
+              "aliases": [],
+              "name": "Sophie Lund",
+              "fictional": true,
+              "created_at": "2026-11-06T11:36:00",
+              "sensitivity": "standard",
+              "id": "P-013",
+              "data_source": "synthetic",
+              "age": 31,
+              "status": "person_of_interest"
+            },
+            "degree": 8,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2026-014",
+            "label": "Incident",
+            "name": "Search of Silverline Logistics office",
+            "properties": {
+              "date": "2026-06-10",
+              "notes": "Forensic accounting in progress.",
+              "created_at": "2026-11-19T11:15:00",
+              "description": "Financial records and a handwritten ledger were seized from the Silverline Logistics office. The external accountant was interviewed as a witness.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2026-014",
+              "category": "Money Laundering",
+              "title": "Search of Silverline Logistics office",
+              "data_source": "synthetic",
+              "status": "under_investigation"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "P-022",
+            "label": "Person",
+            "name": "Karen Mott",
+            "properties": {
+              "aliases": [],
+              "notes": "Shipping clerk at Silverline Logistics. Witness in the charity fundraiser case; no indication of involvement.",
+              "name": "Karen Mott",
+              "fictional": true,
+              "created_at": "2026-11-15T09:00:00",
+              "sensitivity": "standard",
+              "id": "P-022",
+              "data_source": "synthetic",
+              "age": 39,
+              "status": "witness"
+            },
+            "degree": 5,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-002",
+            "label": "Incident",
+            "name": "Warehouse 14 raid, Dock Road",
+            "properties": {
+              "date": "2025-05-02",
+              "notes": "Follow-up on ownership structure ongoing.",
+              "created_at": "2026-11-03T09:50:00",
+              "description": "Search of Warehouse 14 uncovered repackaging equipment and pallets with altered tags. Financial records link the lease to Silverline Logistics.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-002",
+              "category": "Smuggling",
+              "title": "Warehouse 14 raid, Dock Road",
+              "data_source": "synthetic",
+              "status": "under_investigation"
+            },
+            "degree": 5,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2026-013",
+            "label": "Incident",
+            "name": "Vehicle stop at Route 9 interchange",
+            "properties": {
+              "date": "2026-04-22",
+              "notes": "Goods seized.",
+              "description": "A Silverline Logistics truck was stopped at a checkpoint. Toll camera stills show the same truck at the container terminal on earlier dates.",
+              "created_at": "2026-11-17T09:30:00",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2026-013",
+              "category": "Smuggling",
+              "title": "Vehicle stop at Route 9 interchange",
+              "data_source": "synthetic",
+              "status": "closed"
+            },
+            "degree": 5,
+            "score": 0.0
+          },
+          {
+            "id": "P-007",
+            "label": "Person",
+            "name": "Priya Nand",
+            "properties": {
+              "aliases": [],
+              "notes": "External accountant contracted by Silverline Logistics. Cleared after interview; cooperated as a witness.",
+              "name": "Priya Nand",
+              "fictional": true,
+              "created_at": "2026-11-05T08:40:00",
+              "sensitivity": "standard",
+              "id": "P-007",
+              "data_source": "synthetic",
+              "age": 44,
+              "status": "cleared"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-04",
+            "label": "Location",
+            "name": "Riverside Business Park",
+            "properties": {
+              "address": "300 Riverside Drive",
+              "lng": -71.168,
+              "district": "Riverside",
+              "name": "Riverside Business Park",
+              "fictional": true,
+              "id": "LOC-04",
+              "data_source": "synthetic",
+              "lat": 41.702,
+              "location_type": "office_park"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "PH-11",
+            "label": "PhoneNumber",
+            "name": "+1-555-0151",
+            "properties": {
+              "number": "+1-555-0151",
+              "phone_type": "landline",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-11",
+              "data_source": "synthetic"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-02",
+            "label": "Location",
+            "name": "Warehouse 14, Dock Road",
+            "properties": {
+              "address": "14 Dock Road",
+              "lng": -71.211,
+              "district": "Harborside",
+              "name": "Warehouse 14, Dock Road",
+              "fictional": true,
+              "id": "LOC-02",
+              "data_source": "synthetic",
+              "location_type": "warehouse",
+              "lat": 41.718
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "VEH-01",
+            "label": "Vehicle",
+            "name": "PH 4821 KT",
+            "properties": {
+              "color": "White",
+              "year": 2020,
+              "fictional": true,
+              "vehicle_type": "truck",
+              "plate": "PH 4821 KT",
+              "model": "FH 460",
+              "id": "VEH-01",
+              "make": "Volvo",
+              "data_source": "synthetic"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "EV-005",
+            "label": "Evidence",
+            "name": "Bank records for three shell accounts",
+            "properties": {
+              "collected_on": "2025-08-15",
+              "evidence_type": "financial_record",
+              "fictional": true,
+              "description": "Bank records for three shell accounts",
+              "id": "EV-005",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-13",
+            "label": "Location",
+            "name": "Route 9 Interchange Checkpoint",
+            "properties": {
+              "address": "Route 9, Exit 4",
+              "lng": -71.24,
+              "district": "Outskirts",
+              "name": "Route 9 Interchange Checkpoint",
+              "fictional": true,
+              "id": "LOC-13",
+              "data_source": "synthetic",
+              "lat": 41.771,
+              "location_type": "road_checkpoint"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "EV-003",
+            "label": "Evidence",
+            "name": "Pallet tags with altered serial numbers",
+            "properties": {
+              "collected_on": "2025-05-02",
+              "evidence_type": "physical",
+              "fictional": true,
+              "description": "Pallet tags with altered serial numbers",
+              "id": "EV-003",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "EV-011",
+            "label": "Evidence",
+            "name": "Toll booth camera stills, Route 9",
+            "properties": {
+              "collected_on": "2026-04-22",
+              "evidence_type": "cctv",
+              "description": "Toll booth camera stills, Route 9",
+              "fictional": true,
+              "id": "EV-011",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "EV-013",
+            "label": "Evidence",
+            "name": "Handwritten ledger seized from the Silverline office",
+            "properties": {
+              "collected_on": "2026-06-10",
+              "evidence_type": "financial_record",
+              "fictional": true,
+              "description": "Handwritten ledger seized from the Silverline office",
+              "id": "EV-013",
+              "data_source": "synthetic",
+              "status": "under_analysis"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "VEH-06",
+            "label": "Vehicle",
+            "name": "PH GL 907",
+            "properties": {
+              "color": "Dark blue",
+              "year": 2023,
+              "fictional": true,
+              "vehicle_type": "car",
+              "plate": "PH GL 907",
+              "model": "Q5",
+              "id": "VEH-06",
+              "make": "Audi",
+              "data_source": "synthetic"
+            },
+            "degree": 1,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "size": 18,
+        "label_counts": {
+          "Person": 5,
+          "Location": 3,
+          "Evidence": 3,
+          "Incident": 2,
+          "PhoneNumber": 2,
+          "Vehicle": 2,
+          "Organization": 1
+        },
+        "core": {
+          "id": "P-001",
+          "label": "Person",
+          "name": "Victor Kade",
+          "properties": {
+            "notes": "Documented as the principal coordinator of the Harbor Syndicate. Known to communicate through intermediaries.",
+            "aliases": [
+              "The Broker",
+              "V.K."
+            ],
+            "name": "Victor Kade",
+            "fictional": true,
+            "created_at": "2026-11-03T09:15:00",
+            "sensitivity": "sensitive",
+            "id": "P-001",
+            "data_source": "synthetic",
+            "age": 52,
+            "status": "under_investigation"
+          },
+          "degree": 11,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "P-001",
+            "label": "Person",
+            "name": "Victor Kade",
+            "properties": {
+              "notes": "Documented as the principal coordinator of the Harbor Syndicate. Known to communicate through intermediaries.",
+              "aliases": [
+                "The Broker",
+                "V.K."
+              ],
+              "name": "Victor Kade",
+              "fictional": true,
+              "created_at": "2026-11-03T09:15:00",
+              "sensitivity": "sensitive",
+              "id": "P-001",
+              "data_source": "synthetic",
+              "age": 52,
+              "status": "under_investigation"
+            },
+            "degree": 11,
+            "score": 0.0
+          },
+          {
+            "id": "P-005",
+            "label": "Person",
+            "name": "Mira Voss",
+            "properties": {
+              "notes": "Frequent courier between the container terminal and the warehouse.",
+              "aliases": [],
+              "name": "Mira Voss",
+              "fictional": true,
+              "created_at": "2026-11-04T10:12:00",
+              "sensitivity": "standard",
+              "id": "P-005",
+              "data_source": "synthetic",
+              "age": 27,
+              "status": "person_of_interest"
+            },
+            "degree": 11,
+            "score": 0.0
+          },
+          {
+            "id": "ORG-01",
+            "label": "Organization",
+            "name": "Harbor Syndicate",
+            "properties": {
+              "notes": "Principal smuggling and distribution network in Port Haven.",
+              "org_type": "criminal_network",
+              "name": "Harbor Syndicate",
+              "created_at": "2026-11-02T10:00:00",
+              "fictional": true,
+              "id": "ORG-01",
+              "data_source": "synthetic",
+              "status": "active"
+            },
+            "degree": 10,
+            "score": 0.0
+          },
+          {
+            "id": "P-002",
+            "label": "Person",
+            "name": "Lena Marsh",
+            "properties": {
+              "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+              "aliases": [
+                "Marsh"
+              ],
+              "name": "Lena Marsh",
+              "fictional": true,
+              "created_at": "2026-11-03T09:20:00",
+              "sensitivity": "standard",
+              "id": "P-002",
+              "data_source": "synthetic",
+              "age": 38,
+              "status": "under_investigation"
+            },
+            "degree": 8,
+            "score": 0.0
+          },
+          {
+            "id": "P-004",
+            "label": "Person",
+            "name": "Anton Sorel",
+            "properties": {
+              "notes": "Manages Warehouse 14 on Dock Road. Known contact of Lila Tran.",
+              "aliases": [
+                "Tony"
+              ],
+              "name": "Anton Sorel",
+              "fictional": true,
+              "created_at": "2026-11-04T10:05:00",
+              "sensitivity": "standard",
+              "id": "P-004",
+              "data_source": "synthetic",
+              "age": 41,
+              "status": "person_of_interest"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "P-006",
+            "label": "Person",
+            "name": "Declan Roth",
+            "properties": {
+              "notes": "Documented as an enforcer. Also seen working with Northside Crew members.",
+              "aliases": [
+                "Roth"
+              ],
+              "name": "Declan Roth",
+              "fictional": true,
+              "created_at": "2026-11-04T10:18:00",
+              "sensitivity": "standard",
+              "id": "P-006",
+              "data_source": "synthetic",
+              "age": 33,
+              "status": "under_investigation"
+            },
+            "degree": 6,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-001",
+            "label": "Incident",
+            "name": "Container interception at Port Haven Container Terminal",
+            "properties": {
+              "date": "2025-03-14",
+              "notes": "Case closed; two persons convicted in fictional proceedings.",
+              "description": "A refrigerated container declared as seafood parts was found to contain concealed packages. A truck registered to Silverline Logistics was waiting at the gate.",
+              "created_at": "2026-11-03T09:40:00",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-001",
+              "category": "Smuggling",
+              "title": "Container interception at Port Haven Container Terminal",
+              "data_source": "synthetic",
+              "status": "closed"
+            },
+            "degree": 6,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-009",
+            "label": "Incident",
+            "name": "Assault at Harborside Pier 7",
+            "properties": {
+              "date": "2025-12-03",
+              "notes": "Victim statement recorded; identification pending.",
+              "description": "A debtor was assaulted on Pier 7; CCTV footage shows two persons present.",
+              "created_at": "2026-11-13T10:00:00",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-009",
+              "category": "Assault",
+              "title": "Assault at Harborside Pier 7",
+              "data_source": "synthetic",
+              "status": "under_investigation"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-01",
+            "label": "Location",
+            "name": "Port Haven Container Terminal",
+            "properties": {
+              "address": "1 Terminal Way",
+              "lng": -71.204,
+              "district": "Harborside",
+              "name": "Port Haven Container Terminal",
+              "fictional": true,
+              "id": "LOC-01",
+              "data_source": "synthetic",
+              "location_type": "port",
+              "lat": 41.712
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "PH-02",
+            "label": "PhoneNumber",
+            "name": "+1-555-0142",
+            "properties": {
+              "number": "+1-555-0142",
+              "phone_type": "mobile",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-02",
+              "data_source": "synthetic"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "PH-03",
+            "label": "PhoneNumber",
+            "name": "+1-555-0143",
+            "properties": {
+              "number": "+1-555-0143",
+              "phone_type": "burner",
+              "carrier": "PrePay Go (fictional)",
+              "fictional": true,
+              "id": "PH-03",
+              "data_source": "synthetic"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "EV-002",
+            "label": "Evidence",
+            "name": "Mobile phone seized from the courier",
+            "properties": {
+              "collected_on": "2025-03-14",
+              "evidence_type": "digital_device",
+              "description": "Mobile phone seized from the courier",
+              "fictional": true,
+              "id": "EV-002",
+              "data_source": "synthetic",
+              "status": "under_analysis"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "EV-009",
+            "label": "Evidence",
+            "name": "CCTV footage from Pier 7, 23:40-23:55",
+            "properties": {
+              "collected_on": "2025-12-03",
+              "evidence_type": "cctv",
+              "description": "CCTV footage from Pier 7, 23:40-23:55",
+              "fictional": true,
+              "id": "EV-009",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-09",
+            "label": "Location",
+            "name": "Harborside Pier 7",
+            "properties": {
+              "address": "Pier 7",
+              "lng": -71.216,
+              "district": "Harborside",
+              "name": "Harborside Pier 7",
+              "fictional": true,
+              "id": "LOC-09",
+              "data_source": "synthetic",
+              "location_type": "pier",
+              "lat": 41.709
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-11",
+            "label": "Location",
+            "name": "Kade Residence, Cliff Road",
+            "properties": {
+              "address": "2 Cliff Road",
+              "lng": -71.231,
+              "district": "Harborside",
+              "name": "Kade Residence, Cliff Road",
+              "fictional": true,
+              "id": "LOC-11",
+              "data_source": "synthetic",
+              "location_type": "residence",
+              "lat": 41.699
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "VEH-03",
+            "label": "Vehicle",
+            "name": "PH 7710 VN",
+            "properties": {
+              "color": "Grey",
+              "year": 2019,
+              "fictional": true,
+              "vehicle_type": "van",
+              "plate": "PH 7710 VN",
+              "model": "Transit",
+              "id": "VEH-03",
+              "make": "Ford",
+              "data_source": "synthetic"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "EV-001",
+            "label": "Evidence",
+            "name": "Shipping manifest for the intercepted container",
+            "properties": {
+              "collected_on": "2025-03-14",
+              "evidence_type": "document",
+              "fictional": true,
+              "description": "Shipping manifest for the intercepted container",
+              "id": "EV-001",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "VEH-02",
+            "label": "Vehicle",
+            "name": "PH KD 204",
+            "properties": {
+              "color": "Black",
+              "year": 2022,
+              "fictional": true,
+              "vehicle_type": "car",
+              "plate": "PH KD 204",
+              "model": "530d",
+              "id": "VEH-02",
+              "make": "BMW",
+              "data_source": "synthetic"
+            },
+            "degree": 1,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "size": 17,
+        "label_counts": {
+          "PhoneNumber": 5,
+          "Person": 3,
+          "Incident": 3,
+          "Evidence": 3,
+          "Location": 2,
+          "Organization": 1
+        },
+        "core": {
+          "id": "P-016",
+          "label": "Person",
+          "name": "Ruth Kessler",
+          "properties": {
+            "notes": "Recruits cash couriers. Used a community charity event to approach potential recruits.",
+            "aliases": [
+              "Ms. K"
+            ],
+            "name": "Ruth Kessler",
+            "fictional": true,
+            "created_at": "2026-11-10T14:12:00",
+            "sensitivity": "standard",
+            "id": "P-016",
+            "data_source": "synthetic",
+            "age": 47,
+            "status": "person_of_interest"
+          },
+          "degree": 11,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "P-016",
+            "label": "Person",
+            "name": "Ruth Kessler",
+            "properties": {
+              "notes": "Recruits cash couriers. Used a community charity event to approach potential recruits.",
+              "aliases": [
+                "Ms. K"
+              ],
+              "name": "Ruth Kessler",
+              "fictional": true,
+              "created_at": "2026-11-10T14:12:00",
+              "sensitivity": "standard",
+              "id": "P-016",
+              "data_source": "synthetic",
+              "age": 47,
+              "status": "person_of_interest"
+            },
+            "degree": 11,
+            "score": 0.0
+          },
+          {
+            "id": "P-015",
+            "label": "Person",
+            "name": "Felix Arden",
+            "properties": {
+              "notes": "Technical operator; produces counterfeit documents and cloned SIM cards.",
+              "aliases": [
+                "Felix A."
+              ],
+              "name": "Felix Arden",
+              "fictional": true,
+              "created_at": "2026-11-10T14:06:00",
+              "sensitivity": "standard",
+              "id": "P-015",
+              "data_source": "synthetic",
+              "age": 29,
+              "status": "under_investigation"
+            },
+            "degree": 9,
+            "score": 0.0
+          },
+          {
+            "id": "ORG-04",
+            "label": "Organization",
+            "name": "Cerulean Ring",
+            "properties": {
+              "notes": "Document-fraud and money-laundering group.",
+              "org_type": "fraud_ring",
+              "name": "Cerulean Ring",
+              "fictional": true,
+              "created_at": "2026-11-02T10:15:00",
+              "id": "ORG-04",
+              "data_source": "synthetic",
+              "status": "active"
+            },
+            "degree": 9,
+            "score": 0.0
+          },
+          {
+            "id": "P-014",
+            "label": "Person",
+            "name": "Nadia Corvin",
+            "properties": {
+              "notes": "Leads the Cerulean Ring, a document-fraud group operating from Riverside Business Park.",
+              "aliases": [
+                "Cerise"
+              ],
+              "name": "Nadia Corvin",
+              "fictional": true,
+              "created_at": "2026-11-10T14:00:00",
+              "sensitivity": "sensitive",
+              "id": "P-014",
+              "data_source": "synthetic",
+              "age": 36,
+              "status": "under_investigation"
+            },
+            "degree": 8,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-004",
+            "label": "Incident",
+            "name": "Shell-account wire fraud",
+            "properties": {
+              "date": "2025-08-09",
+              "notes": "Bank records requested from three institutions.",
+              "created_at": "2026-11-10T14:30:00",
+              "description": "A series of fraudulent invoices were paid into shell accounts controlled from a suite at Riverside Business Park.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-004",
+              "category": "Fraud",
+              "title": "Shell-account wire fraud",
+              "data_source": "synthetic",
+              "status": "under_investigation"
+            },
+            "degree": 6,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-007",
+            "label": "Incident",
+            "name": "Counterfeit identity documents seized",
+            "properties": {
+              "date": "2025-10-22",
+              "notes": "Document examiner analysis pending.",
+              "created_at": "2026-11-10T14:40:00",
+              "description": "Counterfeit identity cards and printing equipment were seized from a safe house on Larch Street.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-007",
+              "category": "Forgery",
+              "title": "Counterfeit identity documents seized",
+              "data_source": "synthetic",
+              "status": "under_investigation"
+            },
+            "degree": 6,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-14",
+            "label": "Location",
+            "name": "Corvin Consulting, Suite 305",
+            "properties": {
+              "address": "305 Riverside Business Park",
+              "lng": -71.1675,
+              "district": "Riverside",
+              "name": "Corvin Consulting, Suite 305",
+              "fictional": true,
+              "id": "LOC-14",
+              "data_source": "synthetic",
+              "lat": 41.7025,
+              "location_type": "office"
+            },
+            "degree": 6,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2026-011",
+            "label": "Incident",
+            "name": "Prepaid phone cloning probe",
+            "properties": {
+              "date": "2026-02-08",
+              "notes": "Telecom records requested.",
+              "created_at": "2026-11-13T10:20:00",
+              "description": "Calls to a cloned prepaid number were traced to Riverside Business Park. The cloned handset had also been used in an earlier smuggling case.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2026-011",
+              "category": "Fraud",
+              "title": "Prepaid phone cloning probe",
+              "data_source": "synthetic",
+              "status": "open"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "PH-06",
+            "label": "PhoneNumber",
+            "name": "+1-555-0146",
+            "properties": {
+              "number": "+1-555-0146",
+              "phone_type": "mobile",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-06",
+              "data_source": "synthetic"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-07",
+            "label": "Location",
+            "name": "Safe house, 48 Larch Street",
+            "properties": {
+              "address": "48 Larch Street",
+              "lng": -71.229,
+              "district": "Old Town",
+              "name": "Safe house, 48 Larch Street",
+              "fictional": true,
+              "id": "LOC-07",
+              "data_source": "synthetic",
+              "lat": 41.729,
+              "location_type": "residence"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "PH-07",
+            "label": "PhoneNumber",
+            "name": "+1-555-0147",
+            "properties": {
+              "number": "+1-555-0147",
+              "phone_type": "mobile",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-07",
+              "data_source": "synthetic"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "PH-09",
+            "label": "PhoneNumber",
+            "name": "+1-555-0149",
+            "properties": {
+              "number": "+1-555-0149",
+              "phone_type": "mobile",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-09",
+              "data_source": "synthetic"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "EV-004",
+            "label": "Evidence",
+            "name": "Laptop used to issue fraudulent invoices",
+            "properties": {
+              "collected_on": "2025-08-09",
+              "evidence_type": "digital_device",
+              "fictional": true,
+              "description": "Laptop used to issue fraudulent invoices",
+              "id": "EV-004",
+              "data_source": "synthetic",
+              "status": "under_analysis"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "EV-008",
+            "label": "Evidence",
+            "name": "Counterfeit identity cards and printing plate",
+            "properties": {
+              "collected_on": "2025-10-22",
+              "evidence_type": "document",
+              "fictional": true,
+              "description": "Counterfeit identity cards and printing plate",
+              "id": "EV-008",
+              "data_source": "synthetic",
+              "status": "under_analysis"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "PH-08",
+            "label": "PhoneNumber",
+            "name": "+1-555-0148",
+            "properties": {
+              "number": "+1-555-0148",
+              "phone_type": "cloned",
+              "carrier": "PrePay Go (fictional)",
+              "fictional": true,
+              "id": "PH-08",
+              "data_source": "synthetic"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "PH-10",
+            "label": "PhoneNumber",
+            "name": "+1-555-0150",
+            "properties": {
+              "number": "+1-555-0150",
+              "phone_type": "mobile",
+              "carrier": "CityMobile (fictional)",
+              "fictional": true,
+              "id": "PH-10",
+              "data_source": "synthetic"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "EV-012",
+            "label": "Evidence",
+            "name": "Telecom call records for the cloned number",
+            "properties": {
+              "collected_on": "2026-02-20",
+              "evidence_type": "financial_record",
+              "fictional": true,
+              "description": "Telecom call records for the cloned number",
+              "id": "EV-012",
+              "data_source": "synthetic",
+              "status": "under_analysis"
+            },
+            "degree": 2,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "size": 14,
+        "label_counts": {
+          "Person": 5,
+          "PhoneNumber": 3,
+          "Location": 3,
+          "Incident": 2,
+          "Organization": 1
+        },
+        "core": {
+          "id": "P-008",
+          "label": "Person",
+          "name": "Jamal Reyes",
+          "properties": {
+            "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+            "aliases": [
+              "Jay"
+            ],
+            "name": "Jamal Reyes",
+            "fictional": true,
+            "created_at": "2026-11-05T08:46:00",
+            "sensitivity": "standard",
+            "id": "P-008",
+            "data_source": "synthetic",
+            "age": 30,
+            "status": "under_investigation"
+          },
+          "degree": 9,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "P-008",
+            "label": "Person",
+            "name": "Jamal Reyes",
+            "properties": {
+              "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+              "aliases": [
+                "Jay"
+              ],
+              "name": "Jamal Reyes",
+              "fictional": true,
+              "created_at": "2026-11-05T08:46:00",
+              "sensitivity": "standard",
+              "id": "P-008",
+              "data_source": "synthetic",
+              "age": 30,
+              "status": "under_investigation"
+            },
+            "degree": 9,
+            "score": 0.0
+          },
+          {
+            "id": "ORG-02",
+            "label": "Organization",
+            "name": "Northside Crew",
+            "properties": {
+              "notes": "Street-level distribution crew supplied by the Harbor Syndicate.",
+              "org_type": "street_crew",
+              "name": "Northside Crew",
+              "fictional": true,
+              "created_at": "2026-11-02T10:05:00",
+              "id": "ORG-02",
+              "data_source": "synthetic",
+              "status": "active"
+            },
+            "degree": 8,
+            "score": 0.0
+          },
+          {
+            "id": "P-009",
+            "label": "Person",
+            "name": "Carl Bishop",
+            "properties": {
+              "notes": "Street-level distributor in the North Quarter.",
+              "aliases": [
+                "C.B."
+              ],
+              "name": "Carl Bishop",
+              "fictional": true,
+              "created_at": "2026-11-05T08:51:00",
+              "sensitivity": "standard",
+              "id": "P-009",
+              "data_source": "synthetic",
+              "age": 24,
+              "status": "person_of_interest"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "P-011",
+            "label": "Person",
+            "name": "Omar Haddad",
+            "properties": {
+              "notes": "Works as a lookout. Resides at Harborside Residences, Block C.",
+              "aliases": [],
+              "name": "Omar Haddad",
+              "fictional": true,
+              "created_at": "2026-11-05T09:03:00",
+              "sensitivity": "standard",
+              "id": "P-011",
+              "data_source": "synthetic",
+              "age": 21,
+              "status": "person_of_interest"
+            },
+            "degree": 5,
+            "score": 0.0
+          },
+          {
+            "id": "P-010",
+            "label": "Person",
+            "name": "Tanya Wicks",
+            "properties": {
+              "notes": "Street-level distributor; trains at Millbrook Gym.",
+              "aliases": [
+                "Tee"
+              ],
+              "name": "Tanya Wicks",
+              "fictional": true,
+              "created_at": "2026-11-05T08:57:00",
+              "sensitivity": "standard",
+              "id": "P-010",
+              "data_source": "synthetic",
+              "age": 26,
+              "status": "person_of_interest"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-003",
+            "label": "Incident",
+            "name": "Distribution at North Quarter Market",
+            "properties": {
+              "date": "2025-06-21",
+              "notes": "Closed with one caution and two referrals in fictional proceedings.",
+              "description": "Undercover purchases documented street-level distribution around the market stalls on three dates.",
+              "created_at": "2026-11-05T09:10:00",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-003",
+              "category": "Drug Distribution",
+              "title": "Distribution at North Quarter Market",
+              "data_source": "synthetic",
+              "status": "closed"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "PH-04",
+            "label": "PhoneNumber",
+            "name": "+1-555-0144",
+            "properties": {
+              "number": "+1-555-0144",
+              "phone_type": "mobile",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-04",
+              "data_source": "synthetic"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2026-010",
+            "label": "Incident",
+            "name": "Attempted break-in at Warehouse 14",
+            "properties": {
+              "date": "2026-01-19",
+              "notes": "Possible dispute between groups.",
+              "created_at": "2026-11-13T10:10:00",
+              "description": "Two persons were disturbed while trying to force the side door of Warehouse 14. The target warehouse is linked to a different group than the suspects.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2026-010",
+              "category": "Burglary",
+              "title": "Attempted break-in at Warehouse 14",
+              "data_source": "synthetic",
+              "status": "under_investigation"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-10",
+            "label": "Location",
+            "name": "Millbrook Gym",
+            "properties": {
+              "address": "3 Millbrook Lane",
+              "lng": -71.149,
+              "district": "Millbrook",
+              "name": "Millbrook Gym",
+              "fictional": true,
+              "id": "LOC-10",
+              "data_source": "synthetic",
+              "lat": 41.735,
+              "location_type": "sports_facility"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "P-023",
+            "label": "Person",
+            "name": "Alan Reyes",
+            "properties": {
+              "aliases": [],
+              "notes": "Father of Jamal Reyes. Shares a residence; cleared after interview. Included to show that a family or address link is not evidence of involvement.",
+              "name": "Alan Reyes",
+              "fictional": true,
+              "created_at": "2026-11-15T09:05:00",
+              "sensitivity": "standard",
+              "id": "P-023",
+              "data_source": "synthetic",
+              "age": 61,
+              "status": "cleared"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-03",
+            "label": "Location",
+            "name": "North Quarter Market",
+            "properties": {
+              "address": "80 Market Row",
+              "lng": -71.182,
+              "district": "North Quarter",
+              "name": "North Quarter Market",
+              "fictional": true,
+              "id": "LOC-03",
+              "data_source": "synthetic",
+              "location_type": "public_market",
+              "lat": 41.741
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-16",
+            "label": "Location",
+            "name": "Reyes Residence",
+            "properties": {
+              "address": "9 Orchard Court",
+              "lng": -71.185,
+              "district": "North Quarter",
+              "name": "Reyes Residence",
+              "fictional": true,
+              "id": "LOC-16",
+              "data_source": "synthetic",
+              "lat": 41.744,
+              "location_type": "residence"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "PH-01",
+            "label": "PhoneNumber",
+            "name": "+1-555-0141",
+            "properties": {
+              "number": "+1-555-0141",
+              "phone_type": "mobile",
+              "carrier": "HarborTel (fictional)",
+              "fictional": true,
+              "id": "PH-01",
+              "data_source": "synthetic"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "PH-05",
+            "label": "PhoneNumber",
+            "name": "+1-555-0145",
+            "properties": {
+              "number": "+1-555-0145",
+              "phone_type": "burner",
+              "carrier": "PrePay Go (fictional)",
+              "fictional": true,
+              "id": "PH-05",
+              "data_source": "synthetic"
+            },
+            "degree": 2,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "size": 12,
+        "label_counts": {
+          "Person": 4,
+          "Incident": 2,
+          "Location": 2,
+          "Evidence": 2,
+          "Organization": 1,
+          "Vehicle": 1
+        },
+        "core": {
+          "id": "P-020",
+          "label": "Person",
+          "name": "Lila Tran",
+          "properties": {
+            "notes": "Runs a resale shop in Eastgate; documented as a fence connecting burglars and the Cerulean Ring.",
+            "aliases": [
+              "LT"
+            ],
+            "name": "Lila Tran",
+            "fictional": true,
+            "created_at": "2026-11-12T16:32:00",
+            "sensitivity": "standard",
+            "id": "P-020",
+            "data_source": "synthetic",
+            "age": 29,
+            "status": "under_investigation"
+          },
+          "degree": 8,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "P-020",
+            "label": "Person",
+            "name": "Lila Tran",
+            "properties": {
+              "notes": "Runs a resale shop in Eastgate; documented as a fence connecting burglars and the Cerulean Ring.",
+              "aliases": [
+                "LT"
+              ],
+              "name": "Lila Tran",
+              "fictional": true,
+              "created_at": "2026-11-12T16:32:00",
+              "sensitivity": "standard",
+              "id": "P-020",
+              "data_source": "synthetic",
+              "age": 29,
+              "status": "under_investigation"
+            },
+            "degree": 8,
+            "score": 0.0
+          },
+          {
+            "id": "P-018",
+            "label": "Person",
+            "name": "Marco Delgado",
+            "properties": {
+              "notes": "Leads the Eastgate Collective burglary crew.",
+              "aliases": [
+                "Del"
+              ],
+              "name": "Marco Delgado",
+              "fictional": true,
+              "created_at": "2026-11-12T16:20:00",
+              "sensitivity": "standard",
+              "id": "P-018",
+              "data_source": "synthetic",
+              "age": 35,
+              "status": "under_investigation"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "P-019",
+            "label": "Person",
+            "name": "Sean Ockley",
+            "properties": {
+              "notes": "Burglar; supplies stolen goods to Lila Tran.",
+              "aliases": [],
+              "name": "Sean Ockley",
+              "fictional": true,
+              "created_at": "2026-11-12T16:26:00",
+              "sensitivity": "standard",
+              "id": "P-019",
+              "data_source": "synthetic",
+              "age": 28,
+              "status": "person_of_interest"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "ORG-05",
+            "label": "Organization",
+            "name": "Eastgate Collective",
+            "properties": {
+              "notes": "Burglary crew; reduced activity after the Old Town Arcade arrests.",
+              "org_type": "burglary_crew",
+              "name": "Eastgate Collective",
+              "created_at": "2026-11-02T10:20:00",
+              "fictional": true,
+              "id": "ORG-05",
+              "data_source": "synthetic",
+              "status": "dormant"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-005",
+            "label": "Incident",
+            "name": "Burglary at Old Town Arcade",
+            "properties": {
+              "date": "2025-09-17",
+              "notes": "Witness identity restricted.",
+              "description": "A jewelry store was broken into at night. CCTV captured a vehicle leaving toward Eastgate; a resident witnessed the departure.",
+              "created_at": "2026-11-12T16:45:00",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-005",
+              "category": "Burglary",
+              "title": "Burglary at Old Town Arcade",
+              "data_source": "synthetic",
+              "status": "closed"
+            },
+            "degree": 7,
+            "score": 0.0
+          },
+          {
+            "id": "P-021",
+            "label": "Person",
+            "name": "Dwayne Pyle",
+            "properties": {
+              "notes": "Getaway driver for the Eastgate Collective.",
+              "aliases": [],
+              "name": "Dwayne Pyle",
+              "fictional": true,
+              "created_at": "2026-11-12T16:38:00",
+              "sensitivity": "standard",
+              "id": "P-021",
+              "data_source": "synthetic",
+              "age": 40,
+              "status": "person_of_interest"
+            },
+            "degree": 5,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-006",
+            "label": "Incident",
+            "name": "Stolen goods recovered at resale shop",
+            "properties": {
+              "date": "2025-10-05",
+              "notes": "Shop owner cooperated partially.",
+              "created_at": "2026-11-12T16:55:00",
+              "description": "A watch listed as stolen in INC-2025-005 was offered for sale at a resale shop in Eastgate.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-006",
+              "category": "Handling Stolen Property",
+              "title": "Stolen goods recovered at resale shop",
+              "data_source": "synthetic",
+              "status": "closed"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-06",
+            "label": "Location",
+            "name": "Tran Resale Shop",
+            "properties": {
+              "address": "27 Eastgate High Street",
+              "lng": -71.157,
+              "district": "Eastgate",
+              "name": "Tran Resale Shop",
+              "fictional": true,
+              "id": "LOC-06",
+              "data_source": "synthetic",
+              "lat": 41.757,
+              "location_type": "shop"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "EV-006",
+            "label": "Evidence",
+            "name": "Crowbar with partial fingerprints",
+            "properties": {
+              "collected_on": "2025-09-17",
+              "evidence_type": "physical",
+              "description": "Crowbar with partial fingerprints",
+              "fictional": true,
+              "id": "EV-006",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "EV-007",
+            "label": "Evidence",
+            "name": "Stolen watch offered for sale at the resale shop",
+            "properties": {
+              "collected_on": "2025-10-05",
+              "evidence_type": "physical",
+              "fictional": true,
+              "description": "Stolen watch offered for sale at the resale shop",
+              "id": "EV-007",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-05",
+            "label": "Location",
+            "name": "Old Town Arcade",
+            "properties": {
+              "address": "5 Arcade Walk",
+              "lng": -71.223,
+              "district": "Old Town",
+              "name": "Old Town Arcade",
+              "fictional": true,
+              "id": "LOC-05",
+              "data_source": "synthetic",
+              "location_type": "shopping_arcade",
+              "lat": 41.726
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "VEH-04",
+            "label": "Vehicle",
+            "name": "PH DG 318",
+            "properties": {
+              "color": "Blue",
+              "year": 2018,
+              "fictional": true,
+              "vehicle_type": "car",
+              "plate": "PH DG 318",
+              "model": "CR-V",
+              "id": "VEH-04",
+              "make": "Honda",
+              "data_source": "synthetic"
+            },
+            "degree": 2,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "size": 5,
+        "label_counts": {
+          "Person": 1,
+          "Incident": 1,
+          "Evidence": 1,
+          "Location": 1,
+          "Vehicle": 1
+        },
+        "core": {
+          "id": "P-017",
+          "label": "Person",
+          "name": "Ethan Blume",
+          "properties": {
+            "notes": "Cash courier intercepted at Westbrook Bus Station.",
+            "aliases": [],
+            "name": "Ethan Blume",
+            "fictional": true,
+            "created_at": "2026-11-10T14:18:00",
+            "sensitivity": "standard",
+            "id": "P-017",
+            "data_source": "synthetic",
+            "age": 22,
+            "status": "person_of_interest"
+          },
+          "degree": 5,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "P-017",
+            "label": "Person",
+            "name": "Ethan Blume",
+            "properties": {
+              "notes": "Cash courier intercepted at Westbrook Bus Station.",
+              "aliases": [],
+              "name": "Ethan Blume",
+              "fictional": true,
+              "created_at": "2026-11-10T14:18:00",
+              "sensitivity": "standard",
+              "id": "P-017",
+              "data_source": "synthetic",
+              "age": 22,
+              "status": "person_of_interest"
+            },
+            "degree": 5,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2025-008",
+            "label": "Incident",
+            "name": "Cash courier intercepted at Westbrook Bus Station",
+            "properties": {
+              "date": "2025-11-12",
+              "notes": "Courier gave a statement naming the recruiter.",
+              "created_at": "2026-11-10T14:50:00",
+              "description": "A courier carrying packaged cash was stopped before boarding a coach. A prepaid SIM was found with the cash.",
+              "fictional": true,
+              "sensitivity": "standard",
+              "id": "INC-2025-008",
+              "category": "Money Laundering",
+              "title": "Cash courier intercepted at Westbrook Bus Station",
+              "data_source": "synthetic",
+              "status": "closed"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "EV-010",
+            "label": "Evidence",
+            "name": "Prepaid SIM card found with the courier",
+            "properties": {
+              "collected_on": "2025-11-12",
+              "evidence_type": "digital_device",
+              "fictional": true,
+              "description": "Prepaid SIM card found with the courier",
+              "id": "EV-010",
+              "data_source": "synthetic",
+              "status": "in_custody"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-08",
+            "label": "Location",
+            "name": "Westbrook Bus Station",
+            "properties": {
+              "address": "12 Coach Yard",
+              "lng": -71.195,
+              "district": "Westbrook",
+              "name": "Westbrook Bus Station",
+              "fictional": true,
+              "id": "LOC-08",
+              "data_source": "synthetic",
+              "location_type": "transit_station",
+              "lat": 41.688
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "VEH-05",
+            "label": "Vehicle",
+            "name": "PH BM 552",
+            "properties": {
+              "color": "Silver",
+              "year": 2021,
+              "fictional": true,
+              "vehicle_type": "car",
+              "plate": "PH BM 552",
+              "model": "Prius",
+              "id": "VEH-05",
+              "make": "Toyota",
+              "data_source": "synthetic"
+            },
+            "degree": 1,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "size": 5,
+        "label_counts": {
+          "Location": 2,
+          "Organization": 1,
+          "Incident": 1,
+          "Person": 1
+        },
+        "core": {
+          "id": "ORG-06",
+          "label": "Organization",
+          "name": "Millbrook Community Trust",
+          "properties": {
+            "notes": "Legitimate charity operating Westbrook Community Center. Listed only because its premises were misused in INC-012.",
+            "org_type": "community_organization",
+            "name": "Millbrook Community Trust",
+            "created_at": "2026-11-14T12:00:00",
+            "fictional": true,
+            "id": "ORG-06",
+            "data_source": "synthetic",
+            "status": "active"
+          },
+          "degree": 4,
+          "score": 0.0
+        },
+        "members": [
+          {
+            "id": "ORG-06",
+            "label": "Organization",
+            "name": "Millbrook Community Trust",
+            "properties": {
+              "notes": "Legitimate charity operating Westbrook Community Center. Listed only because its premises were misused in INC-012.",
+              "org_type": "community_organization",
+              "name": "Millbrook Community Trust",
+              "created_at": "2026-11-14T12:00:00",
+              "fictional": true,
+              "id": "ORG-06",
+              "data_source": "synthetic",
+              "status": "active"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "INC-2026-012",
+            "label": "Incident",
+            "name": "Charity fundraiser recruitment scheme",
+            "properties": {
+              "date": "2026-03-15",
+              "notes": "Active investigation; access restricted.",
+              "fictional": true,
+              "description": "A person used a community charity event to approach attendees with offers of paid courier work. Staff reported the approach to investigators.",
+              "created_at": "2026-11-16T15:00:00",
+              "sensitivity": "sensitive",
+              "id": "INC-2026-012",
+              "category": "Fraud",
+              "title": "Charity fundraiser recruitment scheme",
+              "data_source": "synthetic",
+              "status": "open"
+            },
+            "degree": 4,
+            "score": 0.0
+          },
+          {
+            "id": "P-024",
+            "label": "Person",
+            "name": "Bethany Cole",
+            "properties": {
+              "aliases": [],
+              "notes": "Witness to the Old Town Arcade burglary. Resides at Harborside Residences, Block C. Identity details restricted.",
+              "name": "Bethany Cole",
+              "fictional": true,
+              "created_at": "2026-11-18T13:45:00",
+              "sensitivity": "sensitive",
+              "id": "P-024",
+              "data_source": "synthetic",
+              "age": 34,
+              "status": "witness"
+            },
+            "degree": 3,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-12",
+            "label": "Location",
+            "name": "Westbrook Community Center",
+            "properties": {
+              "address": "45 Westbrook Green",
+              "lng": -71.19,
+              "district": "Westbrook",
+              "name": "Westbrook Community Center",
+              "fictional": true,
+              "id": "LOC-12",
+              "data_source": "synthetic",
+              "lat": 41.685,
+              "location_type": "community_center"
+            },
+            "degree": 2,
+            "score": 0.0
+          },
+          {
+            "id": "LOC-15",
+            "label": "Location",
+            "name": "Harborside Residences, Block C",
+            "properties": {
+              "address": "60 Quay Street",
+              "lng": -71.207,
+              "district": "Harborside",
+              "name": "Harborside Residences, Block C",
+              "fictional": true,
+              "id": "LOC-15",
+              "data_source": "synthetic",
+              "location_type": "apartment_block",
+              "lat": 41.705
+            },
+            "degree": 2,
+            "score": 0.0
+          }
+        ]
+      }
+    ],
+    "disclaimer": "Centrality and community scores describe how the documented graph is wired. A high score means an entity is well connected in the records, not that the person is guilty of anything. Use these metrics to prioritise further investigation, never as proof of criminal activity."
+  },
+  "degree": {
+    "metric": "degree",
+    "engine": "gds",
+    "note": null,
+    "labels": [
+      "Person",
+      "Organization",
+      "Incident",
+      "Location",
+      "Vehicle",
+      "PhoneNumber",
+      "Evidence"
+    ],
+    "rel_types": [
+      "KNOWS",
+      "MEMBER_OF",
+      "ASSOCIATED_WITH",
+      "INVOLVED_IN",
+      "LOCATED_AT",
+      "USED_VEHICLE",
+      "CONNECTED_TO",
+      "LINKED_TO_EVIDENCE"
+    ],
+    "normalized": true,
+    "total": 90,
+    "items": [
+      {
+        "id": "ORG-03",
+        "label": "Organization",
+        "name": "Silverline Logistics",
+        "properties": {
+          "notes": "Freight company documented as a front for moving contraband.",
+          "org_type": "front_company",
+          "name": "Silverline Logistics",
+          "created_at": "2026-11-02T10:10:00",
+          "fictional": true,
+          "id": "ORG-03",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 12,
+        "score": 0.1348
+      },
+      {
+        "id": "P-001",
+        "label": "Person",
+        "name": "Victor Kade",
+        "properties": {
+          "notes": "Documented as the principal coordinator of the Harbor Syndicate. Known to communicate through intermediaries.",
+          "aliases": [
+            "The Broker",
+            "V.K."
+          ],
+          "name": "Victor Kade",
+          "fictional": true,
+          "created_at": "2026-11-03T09:15:00",
+          "sensitivity": "sensitive",
+          "id": "P-001",
+          "data_source": "synthetic",
+          "age": 52,
+          "status": "under_investigation"
+        },
+        "degree": 11,
+        "score": 0.1236
+      },
+      {
+        "id": "P-003",
+        "label": "Person",
+        "name": "Tobias Renn",
+        "properties": {
+          "notes": "Financial handler; also acts as a finance consultant for Silverline Logistics.",
+          "aliases": [],
+          "name": "Tobias Renn",
+          "fictional": true,
+          "created_at": "2026-11-03T09:25:00",
+          "sensitivity": "standard",
+          "id": "P-003",
+          "data_source": "synthetic",
+          "age": 45,
+          "status": "under_investigation"
+        },
+        "degree": 11,
+        "score": 0.1236
+      },
+      {
+        "id": "P-005",
+        "label": "Person",
+        "name": "Mira Voss",
+        "properties": {
+          "notes": "Frequent courier between the container terminal and the warehouse.",
+          "aliases": [],
+          "name": "Mira Voss",
+          "fictional": true,
+          "created_at": "2026-11-04T10:12:00",
+          "sensitivity": "standard",
+          "id": "P-005",
+          "data_source": "synthetic",
+          "age": 27,
+          "status": "person_of_interest"
+        },
+        "degree": 11,
+        "score": 0.1236
+      },
+      {
+        "id": "P-016",
+        "label": "Person",
+        "name": "Ruth Kessler",
+        "properties": {
+          "notes": "Recruits cash couriers. Used a community charity event to approach potential recruits.",
+          "aliases": [
+            "Ms. K"
+          ],
+          "name": "Ruth Kessler",
+          "fictional": true,
+          "created_at": "2026-11-10T14:12:00",
+          "sensitivity": "standard",
+          "id": "P-016",
+          "data_source": "synthetic",
+          "age": 47,
+          "status": "person_of_interest"
+        },
+        "degree": 11,
+        "score": 0.1236
+      },
+      {
+        "id": "ORG-01",
+        "label": "Organization",
+        "name": "Harbor Syndicate",
+        "properties": {
+          "notes": "Principal smuggling and distribution network in Port Haven.",
+          "org_type": "criminal_network",
+          "name": "Harbor Syndicate",
+          "created_at": "2026-11-02T10:00:00",
+          "fictional": true,
+          "id": "ORG-01",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 10,
+        "score": 0.1124
+      },
+      {
+        "id": "P-008",
+        "label": "Person",
+        "name": "Jamal Reyes",
+        "properties": {
+          "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+          "aliases": [
+            "Jay"
+          ],
+          "name": "Jamal Reyes",
+          "fictional": true,
+          "created_at": "2026-11-05T08:46:00",
+          "sensitivity": "standard",
+          "id": "P-008",
+          "data_source": "synthetic",
+          "age": 30,
+          "status": "under_investigation"
+        },
+        "degree": 9,
+        "score": 0.1011
+      },
+      {
+        "id": "P-015",
+        "label": "Person",
+        "name": "Felix Arden",
+        "properties": {
+          "notes": "Technical operator; produces counterfeit documents and cloned SIM cards.",
+          "aliases": [
+            "Felix A."
+          ],
+          "name": "Felix Arden",
+          "fictional": true,
+          "created_at": "2026-11-10T14:06:00",
+          "sensitivity": "standard",
+          "id": "P-015",
+          "data_source": "synthetic",
+          "age": 29,
+          "status": "under_investigation"
+        },
+        "degree": 9,
+        "score": 0.1011
+      },
+      {
+        "id": "ORG-04",
+        "label": "Organization",
+        "name": "Cerulean Ring",
+        "properties": {
+          "notes": "Document-fraud and money-laundering group.",
+          "org_type": "fraud_ring",
+          "name": "Cerulean Ring",
+          "fictional": true,
+          "created_at": "2026-11-02T10:15:00",
+          "id": "ORG-04",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 9,
+        "score": 0.1011
+      },
+      {
+        "id": "P-002",
+        "label": "Person",
+        "name": "Lena Marsh",
+        "properties": {
+          "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+          "aliases": [
+            "Marsh"
+          ],
+          "name": "Lena Marsh",
+          "fictional": true,
+          "created_at": "2026-11-03T09:20:00",
+          "sensitivity": "standard",
+          "id": "P-002",
+          "data_source": "synthetic",
+          "age": 38,
+          "status": "under_investigation"
+        },
+        "degree": 8,
+        "score": 0.0899
+      }
+    ],
+    "disclaimer": "Centrality and community scores describe how the documented graph is wired. A high score means an entity is well connected in the records, not that the person is guilty of anything. Use these metrics to prioritise further investigation, never as proof of criminal activity."
+  },
+  "betweenness": {
+    "metric": "betweenness",
+    "engine": "gds",
+    "note": null,
+    "labels": [
+      "Person",
+      "Organization",
+      "Incident",
+      "Location",
+      "Vehicle",
+      "PhoneNumber",
+      "Evidence"
+    ],
+    "rel_types": [
+      "KNOWS",
+      "MEMBER_OF",
+      "ASSOCIATED_WITH",
+      "INVOLVED_IN",
+      "LOCATED_AT",
+      "USED_VEHICLE",
+      "CONNECTED_TO",
+      "LINKED_TO_EVIDENCE"
+    ],
+    "normalized": true,
+    "total": 90,
+    "items": [
+      {
+        "id": "P-020",
+        "label": "Person",
+        "name": "Lila Tran",
+        "properties": {
+          "notes": "Runs a resale shop in Eastgate; documented as a fence connecting burglars and the Cerulean Ring.",
+          "aliases": [
+            "LT"
+          ],
+          "name": "Lila Tran",
+          "fictional": true,
+          "created_at": "2026-11-12T16:32:00",
+          "sensitivity": "standard",
+          "id": "P-020",
+          "data_source": "synthetic",
+          "age": 29,
+          "status": "under_investigation"
+        },
+        "degree": 0,
+        "score": 0.1565
+      },
+      {
+        "id": "P-005",
+        "label": "Person",
+        "name": "Mira Voss",
+        "properties": {
+          "notes": "Frequent courier between the container terminal and the warehouse.",
+          "aliases": [],
+          "name": "Mira Voss",
+          "fictional": true,
+          "created_at": "2026-11-04T10:12:00",
+          "sensitivity": "standard",
+          "id": "P-005",
+          "data_source": "synthetic",
+          "age": 27,
+          "status": "person_of_interest"
+        },
+        "degree": 0,
+        "score": 0.1537
+      },
+      {
+        "id": "P-004",
+        "label": "Person",
+        "name": "Anton Sorel",
+        "properties": {
+          "notes": "Manages Warehouse 14 on Dock Road. Known contact of Lila Tran.",
+          "aliases": [
+            "Tony"
+          ],
+          "name": "Anton Sorel",
+          "fictional": true,
+          "created_at": "2026-11-04T10:05:00",
+          "sensitivity": "standard",
+          "id": "P-004",
+          "data_source": "synthetic",
+          "age": 41,
+          "status": "person_of_interest"
+        },
+        "degree": 0,
+        "score": 0.1504
+      },
+      {
+        "id": "P-016",
+        "label": "Person",
+        "name": "Ruth Kessler",
+        "properties": {
+          "notes": "Recruits cash couriers. Used a community charity event to approach potential recruits.",
+          "aliases": [
+            "Ms. K"
+          ],
+          "name": "Ruth Kessler",
+          "fictional": true,
+          "created_at": "2026-11-10T14:12:00",
+          "sensitivity": "standard",
+          "id": "P-016",
+          "data_source": "synthetic",
+          "age": 47,
+          "status": "person_of_interest"
+        },
+        "degree": 0,
+        "score": 0.1429
+      },
+      {
+        "id": "ORG-01",
+        "label": "Organization",
+        "name": "Harbor Syndicate",
+        "properties": {
+          "notes": "Principal smuggling and distribution network in Port Haven.",
+          "org_type": "criminal_network",
+          "name": "Harbor Syndicate",
+          "created_at": "2026-11-02T10:00:00",
+          "fictional": true,
+          "id": "ORG-01",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 0,
+        "score": 0.1288
+      },
+      {
+        "id": "ORG-03",
+        "label": "Organization",
+        "name": "Silverline Logistics",
+        "properties": {
+          "notes": "Freight company documented as a front for moving contraband.",
+          "org_type": "front_company",
+          "name": "Silverline Logistics",
+          "created_at": "2026-11-02T10:10:00",
+          "fictional": true,
+          "id": "ORG-03",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 0,
+        "score": 0.1241
+      },
+      {
+        "id": "P-003",
+        "label": "Person",
+        "name": "Tobias Renn",
+        "properties": {
+          "notes": "Financial handler; also acts as a finance consultant for Silverline Logistics.",
+          "aliases": [],
+          "name": "Tobias Renn",
+          "fictional": true,
+          "created_at": "2026-11-03T09:25:00",
+          "sensitivity": "standard",
+          "id": "P-003",
+          "data_source": "synthetic",
+          "age": 45,
+          "status": "under_investigation"
+        },
+        "degree": 0,
+        "score": 0.1222
+      },
+      {
+        "id": "P-002",
+        "label": "Person",
+        "name": "Lena Marsh",
+        "properties": {
+          "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+          "aliases": [
+            "Marsh"
+          ],
+          "name": "Lena Marsh",
+          "fictional": true,
+          "created_at": "2026-11-03T09:20:00",
+          "sensitivity": "standard",
+          "id": "P-002",
+          "data_source": "synthetic",
+          "age": 38,
+          "status": "under_investigation"
+        },
+        "degree": 0,
+        "score": 0.1058
+      },
+      {
+        "id": "P-022",
+        "label": "Person",
+        "name": "Karen Mott",
+        "properties": {
+          "aliases": [],
+          "notes": "Shipping clerk at Silverline Logistics. Witness in the charity fundraiser case; no indication of involvement.",
+          "name": "Karen Mott",
+          "fictional": true,
+          "created_at": "2026-11-15T09:00:00",
+          "sensitivity": "standard",
+          "id": "P-022",
+          "data_source": "synthetic",
+          "age": 39,
+          "status": "witness"
+        },
+        "degree": 0,
+        "score": 0.1026
+      },
+      {
+        "id": "P-001",
+        "label": "Person",
+        "name": "Victor Kade",
+        "properties": {
+          "notes": "Documented as the principal coordinator of the Harbor Syndicate. Known to communicate through intermediaries.",
+          "aliases": [
+            "The Broker",
+            "V.K."
+          ],
+          "name": "Victor Kade",
+          "fictional": true,
+          "created_at": "2026-11-03T09:15:00",
+          "sensitivity": "sensitive",
+          "id": "P-001",
+          "data_source": "synthetic",
+          "age": 52,
+          "status": "under_investigation"
+        },
+        "degree": 0,
+        "score": 0.0997
+      }
+    ],
+    "disclaimer": "Centrality and community scores describe how the documented graph is wired. A high score means an entity is well connected in the records, not that the person is guilty of anything. Use these metrics to prioritise further investigation, never as proof of criminal activity."
+  },
+  "strength": {
+    "entity": {
+      "id": "P-009",
+      "label": "Person",
+      "name": "Carl Bishop",
+      "properties": {
+        "notes": "Street-level distributor in the North Quarter.",
+        "aliases": [
+          "C.B."
+        ],
+        "name": "Carl Bishop",
+        "fictional": true,
+        "created_at": "2026-11-05T08:51:00",
+        "id": "P-009",
+        "sensitivity": "standard",
+        "data_source": "synthetic",
+        "age": 24,
+        "status": "person_of_interest"
+      },
+      "degree": 7
+    },
+    "neighbours": [
+      {
+        "id": "P-008",
+        "label": "Person",
+        "name": "Jamal Reyes",
+        "properties": {
+          "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+          "aliases": [
+            "Jay"
+          ],
+          "name": "Jamal Reyes",
+          "fictional": true,
+          "created_at": "2026-11-05T08:46:00",
+          "sensitivity": "standard",
+          "id": "P-008",
+          "data_source": "synthetic",
+          "age": 30,
+          "status": "under_investigation"
+        },
+        "degree": 9,
+        "score": 0.4,
+        "level": "moderate",
+        "types": [
+          "KNOWS"
+        ],
+        "link_count": 1,
+        "direction": "incoming"
+      },
+      {
+        "id": "P-010",
+        "label": "Person",
+        "name": "Tanya Wicks",
+        "properties": {
+          "notes": "Street-level distributor; trains at Millbrook Gym.",
+          "aliases": [
+            "Tee"
+          ],
+          "name": "Tanya Wicks",
+          "fictional": true,
+          "created_at": "2026-11-05T08:57:00",
+          "sensitivity": "standard",
+          "id": "P-010",
+          "data_source": "synthetic",
+          "age": 26,
+          "status": "person_of_interest"
+        },
+        "degree": 4,
+        "score": 0.3,
+        "level": "moderate",
+        "types": [
+          "KNOWS"
+        ],
+        "link_count": 1,
+        "direction": "outgoing"
+      },
+      {
+        "id": "ORG-02",
+        "label": "Organization",
+        "name": "Northside Crew",
+        "properties": {
+          "notes": "Street-level distribution crew supplied by the Harbor Syndicate.",
+          "org_type": "street_crew",
+          "name": "Northside Crew",
+          "fictional": true,
+          "created_at": "2026-11-02T10:05:00",
+          "id": "ORG-02",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 8,
+        "score": 0.25,
+        "level": "weak",
+        "types": [
+          "MEMBER_OF"
+        ],
+        "link_count": 1,
+        "direction": "outgoing"
+      },
+      {
+        "id": "P-011",
+        "label": "Person",
+        "name": "Omar Haddad",
+        "properties": {
+          "notes": "Works as a lookout. Resides at Harborside Residences, Block C.",
+          "aliases": [],
+          "name": "Omar Haddad",
+          "fictional": true,
+          "created_at": "2026-11-05T09:03:00",
+          "sensitivity": "standard",
+          "id": "P-011",
+          "data_source": "synthetic",
+          "age": 21,
+          "status": "person_of_interest"
+        },
+        "degree": 5,
+        "score": 0.2,
+        "level": "weak",
+        "types": [
+          "KNOWS"
+        ],
+        "link_count": 1,
+        "direction": "outgoing"
+      },
+      {
+        "id": "INC-2025-003",
+        "label": "Incident",
+        "name": "Distribution at North Quarter Market",
+        "properties": {
+          "date": "2025-06-21",
+          "notes": "Closed with one caution and two referrals in fictional proceedings.",
+          "description": "Undercover purchases documented street-level distribution around the market stalls on three dates.",
+          "created_at": "2026-11-05T09:10:00",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2025-003",
+          "category": "Drug Distribution",
+          "title": "Distribution at North Quarter Market",
+          "data_source": "synthetic",
+          "status": "closed"
+        },
+        "degree": 4,
+        "score": 0.2,
+        "level": "weak",
+        "types": [
+          "INVOLVED_IN"
+        ],
+        "link_count": 1,
+        "direction": "outgoing"
+      },
+      {
+        "id": "INC-2026-010",
+        "label": "Incident",
+        "name": "Attempted break-in at Warehouse 14",
+        "properties": {
+          "date": "2026-01-19",
+          "notes": "Possible dispute between groups.",
+          "created_at": "2026-11-13T10:10:00",
+          "description": "Two persons were disturbed while trying to force the side door of Warehouse 14. The target warehouse is linked to a different group than the suspects.",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2026-010",
+          "category": "Burglary",
+          "title": "Attempted break-in at Warehouse 14",
+          "data_source": "synthetic",
+          "status": "under_investigation"
+        },
+        "degree": 3,
+        "score": 0.2,
+        "level": "weak",
+        "types": [
+          "INVOLVED_IN"
+        ],
+        "link_count": 1,
+        "direction": "outgoing"
+      },
+      {
+        "id": "PH-05",
+        "label": "PhoneNumber",
+        "name": "+1-555-0145",
+        "properties": {
+          "number": "+1-555-0145",
+          "phone_type": "burner",
+          "carrier": "PrePay Go (fictional)",
+          "fictional": true,
+          "id": "PH-05",
+          "data_source": "synthetic"
+        },
+        "degree": 2,
+        "score": 0.02,
+        "level": "weak",
+        "types": [
+          "CONNECTED_TO"
+        ],
+        "link_count": 1,
+        "direction": "outgoing"
+      }
+    ],
+    "levels": {
+      "strong": 0,
+      "moderate": 2,
+      "weak": 5
+    },
+    "formula": "score = sum over links: KNOWS weight/10, MEMBER_OF 0.25, INVOLVED_IN 0.2, ASSOCIATED_WITH 0.15, LINKED_TO_EVIDENCE 0.1, USED_VEHICLE 0.1, LOCATED_AT 0.05, CONNECTED_TO 0.02 + up to 0.3 for call volume; capped at 1.0. strong >= 0.7, moderate >= 0.3, otherwise weak.",
+    "disclaimer": "Centrality and community scores describe how the documented graph is wired. A high score means an entity is well connected in the records, not that the person is guilty of anything. Use these metrics to prioritise further investigation, never as proof of criminal activity."
+  },
+  "relationships": [
+    {
+      "direction": "outgoing",
+      "source": "P-009",
+      "target": "PH-05",
+      "type": "CONNECTED_TO",
+      "properties": {
+        "role": "user"
+      },
+      "rel_id": null,
+      "other": {
+        "id": "PH-05",
+        "label": "PhoneNumber",
+        "name": "+1-555-0145",
+        "properties": {
+          "number": "+1-555-0145",
+          "phone_type": "burner",
+          "carrier": "PrePay Go (fictional)",
+          "fictional": true,
+          "id": "PH-05",
+          "data_source": "synthetic"
+        },
+        "degree": 2
+      }
+    },
+    {
+      "direction": "outgoing",
+      "source": "P-009",
+      "target": "INC-2026-010",
+      "type": "INVOLVED_IN",
+      "properties": {
+        "role": "participant"
+      },
+      "rel_id": null,
+      "other": {
+        "id": "INC-2026-010",
+        "label": "Incident",
+        "name": "Attempted break-in at Warehouse 14",
+        "properties": {
+          "date": "2026-01-19",
+          "notes": "Possible dispute between groups.",
+          "created_at": "2026-11-13T10:10:00",
+          "description": "Two persons were disturbed while trying to force the side door of Warehouse 14. The target warehouse is linked to a different group than the suspects.",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2026-010",
+          "category": "Burglary",
+          "title": "Attempted break-in at Warehouse 14",
+          "data_source": "synthetic",
+          "status": "under_investigation"
+        },
+        "degree": 3
+      }
+    },
+    {
+      "direction": "outgoing",
+      "source": "P-009",
+      "target": "INC-2025-003",
+      "type": "INVOLVED_IN",
+      "properties": {
+        "role": "distributor"
+      },
+      "rel_id": null,
+      "other": {
+        "id": "INC-2025-003",
+        "label": "Incident",
+        "name": "Distribution at North Quarter Market",
+        "properties": {
+          "date": "2025-06-21",
+          "notes": "Closed with one caution and two referrals in fictional proceedings.",
+          "description": "Undercover purchases documented street-level distribution around the market stalls on three dates.",
+          "created_at": "2026-11-05T09:10:00",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2025-003",
+          "category": "Drug Distribution",
+          "title": "Distribution at North Quarter Market",
+          "data_source": "synthetic",
+          "status": "closed"
+        },
+        "degree": 4
+      }
+    },
+    {
+      "direction": "incoming",
+      "source": "P-008",
+      "target": "P-009",
+      "type": "KNOWS",
+      "properties": {
+        "notes": "Crew member",
+        "weight": 4,
+        "since": 2020
+      },
+      "rel_id": null,
+      "other": {
+        "id": "P-008",
+        "label": "Person",
+        "name": "Jamal Reyes",
+        "properties": {
+          "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+          "aliases": [
+            "Jay"
+          ],
+          "name": "Jamal Reyes",
+          "fictional": true,
+          "created_at": "2026-11-05T08:46:00",
+          "sensitivity": "standard",
+          "id": "P-008",
+          "data_source": "synthetic",
+          "age": 30,
+          "status": "under_investigation"
+        },
+        "degree": 9
+      }
+    },
+    {
+      "direction": "outgoing",
+      "source": "P-009",
+      "target": "P-011",
+      "type": "KNOWS",
+      "properties": {
+        "notes": "Neighbourhood acquaintance",
+        "weight": 2,
+        "since": 2023
+      },
+      "rel_id": null,
+      "other": {
+        "id": "P-011",
+        "label": "Person",
+        "name": "Omar Haddad",
+        "properties": {
+          "notes": "Works as a lookout. Resides at Harborside Residences, Block C.",
+          "aliases": [],
+          "name": "Omar Haddad",
+          "fictional": true,
+          "created_at": "2026-11-05T09:03:00",
+          "sensitivity": "standard",
+          "id": "P-011",
+          "data_source": "synthetic",
+          "age": 21,
+          "status": "person_of_interest"
+        },
+        "degree": 5
+      }
+    },
+    {
+      "direction": "outgoing",
+      "source": "P-009",
+      "target": "P-010",
+      "type": "KNOWS",
+      "properties": {
+        "notes": "Work together at the market",
+        "weight": 3,
+        "since": 2021
+      },
+      "rel_id": null,
+      "other": {
+        "id": "P-010",
+        "label": "Person",
+        "name": "Tanya Wicks",
+        "properties": {
+          "notes": "Street-level distributor; trains at Millbrook Gym.",
+          "aliases": [
+            "Tee"
+          ],
+          "name": "Tanya Wicks",
+          "fictional": true,
+          "created_at": "2026-11-05T08:57:00",
+          "sensitivity": "standard",
+          "id": "P-010",
+          "data_source": "synthetic",
+          "age": 26,
+          "status": "person_of_interest"
+        },
+        "degree": 4
+      }
+    },
+    {
+      "direction": "outgoing",
+      "source": "P-009",
+      "target": "ORG-02",
+      "type": "MEMBER_OF",
+      "properties": {
+        "role": "member",
+        "since": 2020
+      },
+      "rel_id": null,
+      "other": {
+        "id": "ORG-02",
+        "label": "Organization",
+        "name": "Northside Crew",
+        "properties": {
+          "notes": "Street-level distribution crew supplied by the Harbor Syndicate.",
+          "org_type": "street_crew",
+          "name": "Northside Crew",
+          "fictional": true,
+          "created_at": "2026-11-02T10:05:00",
+          "id": "ORG-02",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 8
+      }
+    }
+  ],
+  "path": {
+    "nodes": [
+      {
+        "id": "P-009",
+        "label": "Person",
+        "name": "Carl Bishop",
+        "properties": {
+          "notes": "Street-level distributor in the North Quarter.",
+          "aliases": [
+            "C.B."
+          ],
+          "name": "Carl Bishop",
+          "fictional": true,
+          "created_at": "2026-11-05T08:51:00",
+          "sensitivity": "standard",
+          "id": "P-009",
+          "data_source": "synthetic",
+          "age": 24,
+          "status": "person_of_interest"
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-008",
+        "label": "Person",
+        "name": "Jamal Reyes",
+        "properties": {
+          "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+          "aliases": [
+            "Jay"
+          ],
+          "name": "Jamal Reyes",
+          "fictional": true,
+          "created_at": "2026-11-05T08:46:00",
+          "sensitivity": "standard",
+          "id": "P-008",
+          "data_source": "synthetic",
+          "age": 30,
+          "status": "under_investigation"
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-002",
+        "label": "Person",
+        "name": "Lena Marsh",
+        "properties": {
+          "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+          "aliases": [
+            "Marsh"
+          ],
+          "name": "Lena Marsh",
+          "fictional": true,
+          "created_at": "2026-11-03T09:20:00",
+          "sensitivity": "standard",
+          "id": "P-002",
+          "data_source": "synthetic",
+          "age": 38,
+          "status": "under_investigation"
+        },
+        "degree": 0
+      }
+    ],
+    "edges": [
+      {
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        },
+        "forward": false
+      },
+      {
+        "source": "P-002",
+        "target": "P-008",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Supply line to Northside",
+          "weight": 4,
+          "since": 2019
+        },
+        "forward": false
+      }
+    ],
+    "hops": 2,
+    "found": true,
+    "from": "P-009",
+    "to": "P-002"
+  },
+  "alternatives": {
+    "found": true,
+    "from": "P-009",
+    "to": "P-002",
+    "paths": [
+      {
+        "nodes": [
+          {
+            "id": "P-009",
+            "label": "Person",
+            "name": "Carl Bishop",
+            "properties": {
+              "notes": "Street-level distributor in the North Quarter.",
+              "aliases": [
+                "C.B."
+              ],
+              "name": "Carl Bishop",
+              "fictional": true,
+              "created_at": "2026-11-05T08:51:00",
+              "sensitivity": "standard",
+              "id": "P-009",
+              "data_source": "synthetic",
+              "age": 24,
+              "status": "person_of_interest"
+            },
+            "degree": 0
+          },
+          {
+            "id": "P-008",
+            "label": "Person",
+            "name": "Jamal Reyes",
+            "properties": {
+              "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+              "aliases": [
+                "Jay"
+              ],
+              "name": "Jamal Reyes",
+              "fictional": true,
+              "created_at": "2026-11-05T08:46:00",
+              "sensitivity": "standard",
+              "id": "P-008",
+              "data_source": "synthetic",
+              "age": 30,
+              "status": "under_investigation"
+            },
+            "degree": 0
+          },
+          {
+            "id": "P-002",
+            "label": "Person",
+            "name": "Lena Marsh",
+            "properties": {
+              "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+              "aliases": [
+                "Marsh"
+              ],
+              "name": "Lena Marsh",
+              "fictional": true,
+              "created_at": "2026-11-03T09:20:00",
+              "sensitivity": "standard",
+              "id": "P-002",
+              "data_source": "synthetic",
+              "age": 38,
+              "status": "under_investigation"
+            },
+            "degree": 0
+          }
+        ],
+        "edges": [
+          {
+            "source": "P-008",
+            "target": "P-009",
+            "type": "KNOWS",
+            "properties": {
+              "notes": "Crew member",
+              "weight": 4,
+              "since": 2020
+            },
+            "forward": false
+          },
+          {
+            "source": "P-002",
+            "target": "P-008",
+            "type": "KNOWS",
+            "properties": {
+              "notes": "Supply line to Northside",
+              "weight": 4,
+              "since": 2019
+            },
+            "forward": false
+          }
+        ],
+        "hops": 2
+      }
+    ],
+    "count": 1
+  },
+  "shared": {
+    "a": "P-009",
+    "b": "P-002",
+    "shared": [
+      {
+        "id": "P-008",
+        "label": "Person",
+        "name": "Jamal Reyes",
+        "properties": {
+          "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+          "aliases": [
+            "Jay"
+          ],
+          "name": "Jamal Reyes",
+          "fictional": true,
+          "created_at": "2026-11-05T08:46:00",
+          "sensitivity": "standard",
+          "id": "P-008",
+          "data_source": "synthetic",
+          "age": 30,
+          "status": "under_investigation"
+        },
+        "degree": 9,
+        "link_types": [
+          {
+            "from_a": "KNOWS",
+            "to_b": "KNOWS"
+          }
+        ]
+      }
+    ],
+    "count": 1
+  },
+  "routes": {
+    "from": "P-009",
+    "to": "P-002",
+    "max_hops": 4,
+    "count": 10,
+    "truncated": true,
+    "paths": [
+      {
+        "nodes": [
+          "P-009",
+          "P-008",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "P-008",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Crew member",
+                  "weight": 4,
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-008",
+            "target": "P-002",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Supply line to Northside",
+                  "weight": 4,
+                  "since": 2019
+                }
+              }
+            ]
+          }
+        ],
+        "length": 2
+      },
+      {
+        "nodes": [
+          "P-009",
+          "P-008",
+          "ORG-02",
+          "P-006",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "P-008",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Crew member",
+                  "weight": 4,
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-008",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "leader",
+                  "since": 2019
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-006",
+            "types": [
+              "ASSOCIATED_WITH"
+            ],
+            "links": [
+              {
+                "type": "ASSOCIATED_WITH",
+                "properties": {
+                  "role": "known to work with crew"
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-006",
+            "target": "P-002",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Frequent contact",
+                  "weight": 4,
+                  "since": 2016
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      },
+      {
+        "nodes": [
+          "P-009",
+          "P-008",
+          "ORG-02",
+          "ORG-01",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "P-008",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Crew member",
+                  "weight": 4,
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-008",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "leader",
+                  "since": 2019
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "ORG-01",
+            "types": [
+              "ASSOCIATED_WITH"
+            ],
+            "links": [
+              {
+                "type": "ASSOCIATED_WITH",
+                "properties": {
+                  "role": "supplier relationship"
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-01",
+            "target": "P-002",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "lieutenant",
+                  "since": 2014
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      },
+      {
+        "nodes": [
+          "P-009",
+          "P-008",
+          "PH-04",
+          "PH-02",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "P-008",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Crew member",
+                  "weight": 4,
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-008",
+            "target": "PH-04",
+            "types": [
+              "CONNECTED_TO"
+            ],
+            "links": [
+              {
+                "type": "CONNECTED_TO",
+                "properties": {
+                  "role": "registered user"
+                }
+              }
+            ]
+          },
+          {
+            "source": "PH-04",
+            "target": "PH-02",
+            "types": [
+              "CONNECTED_TO"
+            ],
+            "links": [
+              {
+                "type": "CONNECTED_TO",
+                "properties": {
+                  "period": "2025-2026",
+                  "call_count": 15
+                }
+              }
+            ]
+          },
+          {
+            "source": "PH-02",
+            "target": "P-002",
+            "types": [
+              "CONNECTED_TO"
+            ],
+            "links": [
+              {
+                "type": "CONNECTED_TO",
+                "properties": {
+                  "role": "registered user"
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      },
+      {
+        "nodes": [
+          "P-009",
+          "ORG-02",
+          "P-006",
+          "P-001",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-006",
+            "types": [
+              "ASSOCIATED_WITH"
+            ],
+            "links": [
+              {
+                "type": "ASSOCIATED_WITH",
+                "properties": {
+                  "role": "known to work with crew"
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-006",
+            "target": "P-001",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Direct contact",
+                  "weight": 4,
+                  "since": 2016
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-001",
+            "target": "P-002",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Long-standing coordination",
+                  "weight": 5,
+                  "since": 2014
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      },
+      {
+        "nodes": [
+          "P-009",
+          "ORG-02",
+          "P-006",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-006",
+            "types": [
+              "ASSOCIATED_WITH"
+            ],
+            "links": [
+              {
+                "type": "ASSOCIATED_WITH",
+                "properties": {
+                  "role": "known to work with crew"
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-006",
+            "target": "P-002",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Frequent contact",
+                  "weight": 4,
+                  "since": 2016
+                }
+              }
+            ]
+          }
+        ],
+        "length": 3
+      },
+      {
+        "nodes": [
+          "P-009",
+          "ORG-02",
+          "P-006",
+          "ORG-01",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-006",
+            "types": [
+              "ASSOCIATED_WITH"
+            ],
+            "links": [
+              {
+                "type": "ASSOCIATED_WITH",
+                "properties": {
+                  "role": "known to work with crew"
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-006",
+            "target": "ORG-01",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2016
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-01",
+            "target": "P-002",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "lieutenant",
+                  "since": 2014
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      },
+      {
+        "nodes": [
+          "P-009",
+          "ORG-02",
+          "P-006",
+          "INC-2025-009",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-006",
+            "types": [
+              "ASSOCIATED_WITH"
+            ],
+            "links": [
+              {
+                "type": "ASSOCIATED_WITH",
+                "properties": {
+                  "role": "known to work with crew"
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-006",
+            "target": "INC-2025-009",
+            "types": [
+              "INVOLVED_IN"
+            ],
+            "links": [
+              {
+                "type": "INVOLVED_IN",
+                "properties": {
+                  "role": "participant"
+                }
+              }
+            ]
+          },
+          {
+            "source": "INC-2025-009",
+            "target": "P-002",
+            "types": [
+              "INVOLVED_IN"
+            ],
+            "links": [
+              {
+                "type": "INVOLVED_IN",
+                "properties": {
+                  "role": "organizer"
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      },
+      {
+        "nodes": [
+          "P-009",
+          "ORG-02",
+          "P-008",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-008",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "leader",
+                  "since": 2019
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-008",
+            "target": "P-002",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Supply line to Northside",
+                  "weight": 4,
+                  "since": 2019
+                }
+              }
+            ]
+          }
+        ],
+        "length": 3
+      },
+      {
+        "nodes": [
+          "P-009",
+          "ORG-02",
+          "P-010",
+          "P-008",
+          "P-002"
+        ],
+        "hops": [
+          {
+            "source": "P-009",
+            "target": "ORG-02",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2020
+                }
+              }
+            ]
+          },
+          {
+            "source": "ORG-02",
+            "target": "P-010",
+            "types": [
+              "MEMBER_OF"
+            ],
+            "links": [
+              {
+                "type": "MEMBER_OF",
+                "properties": {
+                  "role": "member",
+                  "since": 2021
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-010",
+            "target": "P-008",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Crew member",
+                  "weight": 3,
+                  "since": 2021
+                }
+              }
+            ]
+          },
+          {
+            "source": "P-008",
+            "target": "P-002",
+            "types": [
+              "KNOWS"
+            ],
+            "links": [
+              {
+                "type": "KNOWS",
+                "properties": {
+                  "notes": "Supply line to Northside",
+                  "weight": 4,
+                  "since": 2019
+                }
+              }
+            ]
+          }
+        ],
+        "length": 4
+      }
+    ],
+    "disclaimer": "Centrality and community scores describe how the documented graph is wired. A high score means an entity is well connected in the records, not that the person is guilty of anything. Use these metrics to prioritise further investigation, never as proof of criminal activity."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "P-009",
+        "label": "Person",
+        "name": "Carl Bishop",
+        "properties": {
+          "notes": "Street-level distributor in the North Quarter.",
+          "aliases": [
+            "C.B."
+          ],
+          "name": "Carl Bishop",
+          "fictional": true,
+          "created_at": "2026-11-05T08:51:00",
+          "sensitivity": "standard",
+          "id": "P-009",
+          "data_source": "synthetic",
+          "age": 24,
+          "status": "person_of_interest"
+        },
+        "degree": 0
+      },
+      {
+        "id": "PH-05",
+        "label": "PhoneNumber",
+        "name": "+1-555-0145",
+        "properties": {
+          "number": "+1-555-0145",
+          "phone_type": "burner",
+          "carrier": "PrePay Go (fictional)",
+          "fictional": true,
+          "id": "PH-05",
+          "data_source": "synthetic"
+        },
+        "degree": 0
+      },
+      {
+        "id": "PH-04",
+        "label": "PhoneNumber",
+        "name": "+1-555-0144",
+        "properties": {
+          "number": "+1-555-0144",
+          "phone_type": "mobile",
+          "carrier": "HarborTel (fictional)",
+          "fictional": true,
+          "id": "PH-04",
+          "data_source": "synthetic"
+        },
+        "degree": 0
+      },
+      {
+        "id": "INC-2025-003",
+        "label": "Incident",
+        "name": "Distribution at North Quarter Market",
+        "properties": {
+          "date": "2025-06-21",
+          "notes": "Closed with one caution and two referrals in fictional proceedings.",
+          "description": "Undercover purchases documented street-level distribution around the market stalls on three dates.",
+          "created_at": "2026-11-05T09:10:00",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2025-003",
+          "category": "Drug Distribution",
+          "title": "Distribution at North Quarter Market",
+          "data_source": "synthetic",
+          "status": "closed"
+        },
+        "degree": 0
+      },
+      {
+        "id": "ORG-02",
+        "label": "Organization",
+        "name": "Northside Crew",
+        "properties": {
+          "notes": "Street-level distribution crew supplied by the Harbor Syndicate.",
+          "org_type": "street_crew",
+          "name": "Northside Crew",
+          "fictional": true,
+          "created_at": "2026-11-02T10:05:00",
+          "id": "ORG-02",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-008",
+        "label": "Person",
+        "name": "Jamal Reyes",
+        "properties": {
+          "notes": "Leads the Northside Crew. Reports to Lena Marsh for supply.",
+          "aliases": [
+            "Jay"
+          ],
+          "name": "Jamal Reyes",
+          "fictional": true,
+          "created_at": "2026-11-05T08:46:00",
+          "sensitivity": "standard",
+          "id": "P-008",
+          "data_source": "synthetic",
+          "age": 30,
+          "status": "under_investigation"
+        },
+        "degree": 0
+      },
+      {
+        "id": "LOC-03",
+        "label": "Location",
+        "name": "North Quarter Market",
+        "properties": {
+          "address": "80 Market Row",
+          "lng": -71.182,
+          "district": "North Quarter",
+          "name": "North Quarter Market",
+          "fictional": true,
+          "id": "LOC-03",
+          "data_source": "synthetic",
+          "location_type": "public_market",
+          "lat": 41.741
+        },
+        "degree": 0
+      },
+      {
+        "id": "INC-2026-010",
+        "label": "Incident",
+        "name": "Attempted break-in at Warehouse 14",
+        "properties": {
+          "date": "2026-01-19",
+          "notes": "Possible dispute between groups.",
+          "created_at": "2026-11-13T10:10:00",
+          "description": "Two persons were disturbed while trying to force the side door of Warehouse 14. The target warehouse is linked to a different group than the suspects.",
+          "fictional": true,
+          "sensitivity": "standard",
+          "id": "INC-2026-010",
+          "category": "Burglary",
+          "title": "Attempted break-in at Warehouse 14",
+          "data_source": "synthetic",
+          "status": "under_investigation"
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-011",
+        "label": "Person",
+        "name": "Omar Haddad",
+        "properties": {
+          "notes": "Works as a lookout. Resides at Harborside Residences, Block C.",
+          "aliases": [],
+          "name": "Omar Haddad",
+          "fictional": true,
+          "created_at": "2026-11-05T09:03:00",
+          "sensitivity": "standard",
+          "id": "P-011",
+          "data_source": "synthetic",
+          "age": 21,
+          "status": "person_of_interest"
+        },
+        "degree": 0
+      },
+      {
+        "id": "LOC-02",
+        "label": "Location",
+        "name": "Warehouse 14, Dock Road",
+        "properties": {
+          "address": "14 Dock Road",
+          "lng": -71.211,
+          "district": "Harborside",
+          "name": "Warehouse 14, Dock Road",
+          "fictional": true,
+          "id": "LOC-02",
+          "data_source": "synthetic",
+          "location_type": "warehouse",
+          "lat": 41.718
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-010",
+        "label": "Person",
+        "name": "Tanya Wicks",
+        "properties": {
+          "notes": "Street-level distributor; trains at Millbrook Gym.",
+          "aliases": [
+            "Tee"
+          ],
+          "name": "Tanya Wicks",
+          "fictional": true,
+          "created_at": "2026-11-05T08:57:00",
+          "sensitivity": "standard",
+          "id": "P-010",
+          "data_source": "synthetic",
+          "age": 26,
+          "status": "person_of_interest"
+        },
+        "degree": 0
+      },
+      {
+        "id": "LOC-10",
+        "label": "Location",
+        "name": "Millbrook Gym",
+        "properties": {
+          "address": "3 Millbrook Lane",
+          "lng": -71.149,
+          "district": "Millbrook",
+          "name": "Millbrook Gym",
+          "fictional": true,
+          "id": "LOC-10",
+          "data_source": "synthetic",
+          "lat": 41.735,
+          "location_type": "sports_facility"
+        },
+        "degree": 0
+      },
+      {
+        "id": "LOC-15",
+        "label": "Location",
+        "name": "Harborside Residences, Block C",
+        "properties": {
+          "address": "60 Quay Street",
+          "lng": -71.207,
+          "district": "Harborside",
+          "name": "Harborside Residences, Block C",
+          "fictional": true,
+          "id": "LOC-15",
+          "data_source": "synthetic",
+          "location_type": "apartment_block",
+          "lat": 41.705
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-002",
+        "label": "Person",
+        "name": "Lena Marsh",
+        "properties": {
+          "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+          "aliases": [
+            "Marsh"
+          ],
+          "name": "Lena Marsh",
+          "fictional": true,
+          "created_at": "2026-11-03T09:20:00",
+          "sensitivity": "standard",
+          "id": "P-002",
+          "data_source": "synthetic",
+          "age": 38,
+          "status": "under_investigation"
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-023",
+        "label": "Person",
+        "name": "Alan Reyes",
+        "properties": {
+          "aliases": [],
+          "notes": "Father of Jamal Reyes. Shares a residence; cleared after interview. Included to show that a family or address link is not evidence of involvement.",
+          "name": "Alan Reyes",
+          "fictional": true,
+          "created_at": "2026-11-15T09:05:00",
+          "sensitivity": "standard",
+          "id": "P-023",
+          "data_source": "synthetic",
+          "age": 61,
+          "status": "cleared"
+        },
+        "degree": 0
+      },
+      {
+        "id": "LOC-16",
+        "label": "Location",
+        "name": "Reyes Residence",
+        "properties": {
+          "address": "9 Orchard Court",
+          "lng": -71.185,
+          "district": "North Quarter",
+          "name": "Reyes Residence",
+          "fictional": true,
+          "id": "LOC-16",
+          "data_source": "synthetic",
+          "lat": 41.744,
+          "location_type": "residence"
+        },
+        "degree": 0
+      },
+      {
+        "id": "P-006",
+        "label": "Person",
+        "name": "Declan Roth",
+        "properties": {
+          "notes": "Documented as an enforcer. Also seen working with Northside Crew members.",
+          "aliases": [
+            "Roth"
+          ],
+          "name": "Declan Roth",
+          "fictional": true,
+          "created_at": "2026-11-04T10:18:00",
+          "sensitivity": "standard",
+          "id": "P-006",
+          "data_source": "synthetic",
+          "age": 33,
+          "status": "under_investigation"
+        },
+        "degree": 0
+      },
+      {
+        "id": "ORG-01",
+        "label": "Organization",
+        "name": "Harbor Syndicate",
+        "properties": {
+          "notes": "Principal smuggling and distribution network in Port Haven.",
+          "org_type": "criminal_network",
+          "name": "Harbor Syndicate",
+          "created_at": "2026-11-02T10:00:00",
+          "fictional": true,
+          "id": "ORG-01",
+          "data_source": "synthetic",
+          "status": "active"
+        },
+        "degree": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "P-009|CONNECTED_TO|PH-05|0",
+        "source": "P-009",
+        "target": "PH-05",
+        "type": "CONNECTED_TO",
+        "properties": {
+          "role": "user"
+        }
+      },
+      {
+        "id": "P-009|CONNECTED_TO|PH-05|1",
+        "source": "P-009",
+        "target": "PH-05",
+        "type": "CONNECTED_TO",
+        "properties": {
+          "role": "user"
+        }
+      },
+      {
+        "id": "PH-05|CONNECTED_TO|PH-04|0",
+        "source": "PH-05",
+        "target": "PH-04",
+        "type": "CONNECTED_TO",
+        "properties": {
+          "period": "2025-2026",
+          "call_count": 30
+        }
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2025-003|0",
+        "source": "P-009",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "distributor"
+        }
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2025-003|1",
+        "source": "P-009",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "distributor"
+        }
+      },
+      {
+        "id": "ORG-02|INVOLVED_IN|INC-2025-003|0",
+        "source": "ORG-02",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "named group"
+        }
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2025-003|2",
+        "source": "P-009",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "distributor"
+        }
+      },
+      {
+        "id": "P-008|INVOLVED_IN|INC-2025-003|0",
+        "source": "P-008",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "organizer"
+        }
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2025-003|3",
+        "source": "P-009",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "distributor"
+        }
+      },
+      {
+        "id": "INC-2025-003|LOCATED_AT|LOC-03|0",
+        "source": "INC-2025-003",
+        "target": "LOC-03",
+        "type": "LOCATED_AT",
+        "properties": {}
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2026-010|0",
+        "source": "P-009",
+        "target": "INC-2026-010",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "participant"
+        }
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2026-010|1",
+        "source": "P-009",
+        "target": "INC-2026-010",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "participant"
+        }
+      },
+      {
+        "id": "P-011|INVOLVED_IN|INC-2026-010|0",
+        "source": "P-011",
+        "target": "INC-2026-010",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "participant"
+        }
+      },
+      {
+        "id": "P-009|INVOLVED_IN|INC-2026-010|2",
+        "source": "P-009",
+        "target": "INC-2026-010",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "participant"
+        }
+      },
+      {
+        "id": "INC-2026-010|LOCATED_AT|LOC-02|0",
+        "source": "INC-2026-010",
+        "target": "LOC-02",
+        "type": "LOCATED_AT",
+        "properties": {}
+      },
+      {
+        "id": "P-009|KNOWS|P-010|0",
+        "source": "P-009",
+        "target": "P-010",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Work together at the market",
+          "weight": 3,
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-010|1",
+        "source": "P-009",
+        "target": "P-010",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Work together at the market",
+          "weight": 3,
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-010|0",
+        "source": "P-008",
+        "target": "P-010",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 3,
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-010|2",
+        "source": "P-009",
+        "target": "P-010",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Work together at the market",
+          "weight": 3,
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-010|LOCATED_AT|LOC-10|0",
+        "source": "P-010",
+        "target": "LOC-10",
+        "type": "LOCATED_AT",
+        "properties": {
+          "role": "gym member"
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-010|3",
+        "source": "P-009",
+        "target": "P-010",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Work together at the market",
+          "weight": 3,
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-010|MEMBER_OF|ORG-02|0",
+        "source": "P-010",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-011|0",
+        "source": "P-009",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Neighbourhood acquaintance",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-011|1",
+        "source": "P-009",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Neighbourhood acquaintance",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-011|INVOLVED_IN|INC-2026-010|1",
+        "source": "P-011",
+        "target": "INC-2026-010",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "participant"
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-011|2",
+        "source": "P-009",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Neighbourhood acquaintance",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-011|0",
+        "source": "P-008",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Lookout",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-011|3",
+        "source": "P-009",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Neighbourhood acquaintance",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-011|LOCATED_AT|LOC-15|0",
+        "source": "P-011",
+        "target": "LOC-15",
+        "type": "LOCATED_AT",
+        "properties": {
+          "role": "residence"
+        }
+      },
+      {
+        "id": "P-009|KNOWS|P-011|4",
+        "source": "P-009",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Neighbourhood acquaintance",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-011|MEMBER_OF|ORG-02|0",
+        "source": "P-011",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|0",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|1",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|CONNECTED_TO|PH-04|0",
+        "source": "P-008",
+        "target": "PH-04",
+        "type": "CONNECTED_TO",
+        "properties": {
+          "role": "registered user"
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|2",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|INVOLVED_IN|INC-2025-003|1",
+        "source": "P-008",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "organizer"
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|3",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-002|KNOWS|P-008|0",
+        "source": "P-002",
+        "target": "P-008",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Supply line to Northside",
+          "weight": 4,
+          "since": 2019
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|4",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-023|0",
+        "source": "P-008",
+        "target": "P-023",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Father and son",
+          "weight": 5,
+          "since": 1996
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|5",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-010|1",
+        "source": "P-008",
+        "target": "P-010",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 3,
+          "since": 2021
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|6",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-011|1",
+        "source": "P-008",
+        "target": "P-011",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Lookout",
+          "weight": 2,
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|7",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|LOCATED_AT|LOC-16|0",
+        "source": "P-008",
+        "target": "LOC-16",
+        "type": "LOCATED_AT",
+        "properties": {
+          "role": "residence"
+        }
+      },
+      {
+        "id": "P-008|KNOWS|P-009|8",
+        "source": "P-008",
+        "target": "P-009",
+        "type": "KNOWS",
+        "properties": {
+          "notes": "Crew member",
+          "weight": 4,
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|MEMBER_OF|ORG-02|0",
+        "source": "P-008",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "leader",
+          "since": 2019
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|0",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|1",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-006|ASSOCIATED_WITH|ORG-02|0",
+        "source": "P-006",
+        "target": "ORG-02",
+        "type": "ASSOCIATED_WITH",
+        "properties": {
+          "role": "known to work with crew"
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|2",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "ORG-02|ASSOCIATED_WITH|ORG-01|0",
+        "source": "ORG-02",
+        "target": "ORG-01",
+        "type": "ASSOCIATED_WITH",
+        "properties": {
+          "role": "supplier relationship"
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|3",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "ORG-02|INVOLVED_IN|INC-2025-003|1",
+        "source": "ORG-02",
+        "target": "INC-2025-003",
+        "type": "INVOLVED_IN",
+        "properties": {
+          "role": "named group"
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|4",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "ORG-02|LOCATED_AT|LOC-03|0",
+        "source": "ORG-02",
+        "target": "LOC-03",
+        "type": "LOCATED_AT",
+        "properties": {
+          "role": "territory"
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|5",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-011|MEMBER_OF|ORG-02|1",
+        "source": "P-011",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2023
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|6",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-008|MEMBER_OF|ORG-02|1",
+        "source": "P-008",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "leader",
+          "since": 2019
+        }
+      },
+      {
+        "id": "P-009|MEMBER_OF|ORG-02|7",
+        "source": "P-009",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2020
+        }
+      },
+      {
+        "id": "P-010|MEMBER_OF|ORG-02|1",
+        "source": "P-010",
+        "target": "ORG-02",
+        "type": "MEMBER_OF",
+        "properties": {
+          "role": "member",
+          "since": 2021
+        }
+      }
+    ],
+    "center": "P-009",
+    "depth": 2,
+    "labels": [
+      "Person",
+      "Organization",
+      "Incident",
+      "Location",
+      "Vehicle",
+      "PhoneNumber",
+      "Evidence"
+    ],
+    "rel_types": [
+      "KNOWS",
+      "MEMBER_OF",
+      "ASSOCIATED_WITH",
+      "INVOLVED_IN",
+      "LOCATED_AT",
+      "USED_VEHICLE",
+      "CONNECTED_TO",
+      "LINKED_TO_EVIDENCE"
+    ]
+  },
+  "target": {
+    "query": "P-002",
+    "items": [
+      {
+        "id": "P-002",
+        "label": "Person",
+        "name": "Lena Marsh",
+        "properties": {
+          "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+          "aliases": [
+            "Marsh"
+          ],
+          "name": "Lena Marsh",
+          "fictional": true,
+          "created_at": "2026-11-03T09:20:00",
+          "id": "P-002",
+          "sensitivity": "standard",
+          "data_source": "synthetic",
+          "age": 38,
+          "status": "under_investigation"
+        },
+        "degree": 8
+      }
+    ],
+    "total": 1
+  },
+  "target_entity": {
+    "id": "P-002",
+    "label": "Person",
+    "name": "Lena Marsh",
+    "properties": {
+      "notes": "Coordinates day-to-day distribution and maintains contact with the Northside Crew.",
+      "aliases": [
+        "Marsh"
+      ],
+      "name": "Lena Marsh",
+      "fictional": true,
+      "created_at": "2026-11-03T09:20:00",
+      "id": "P-002",
+      "sensitivity": "standard",
+      "data_source": "synthetic",
+      "age": 38,
+      "status": "under_investigation"
+    },
+    "degree": 8
+  },
+  "names": {
+    "P-009": "Carl Bishop",
+    "PH-05": "+1-555-0145",
+    "PH-04": "+1-555-0144",
+    "INC-2025-003": "Distribution at North Quarter Market",
+    "ORG-02": "Northside Crew",
+    "P-008": "Jamal Reyes",
+    "LOC-03": "North Quarter Market",
+    "INC-2026-010": "Attempted break-in at Warehouse 14",
+    "P-011": "Omar Haddad",
+    "LOC-02": "Warehouse 14, Dock Road",
+    "P-010": "Tanya Wicks",
+    "LOC-10": "Millbrook Gym",
+    "LOC-15": "Harborside Residences, Block C",
+    "P-002": "Lena Marsh",
+    "P-023": "Alan Reyes",
+    "LOC-16": "Reyes Residence",
+    "P-006": "Declan Roth",
+    "ORG-01": "Harbor Syndicate"
+  }
+}

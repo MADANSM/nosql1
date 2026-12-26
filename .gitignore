@@ -1,0 +1,18 @@
+# secrets and local configuration
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# build and editor files
+*.log
+.DS_Store

@@ -1,0 +1,41 @@
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    environment:
+      - NEO4J_AUTH=neo4j/${NEO4J_PASSWORD:-change-me}
+      # GDS compatibility: use GDS 2.13.x with Neo4j 5.26 (2.20 needs Neo4j 2025.x).
+      - NEO4J_PLUGINS=["graph-data-science"]
+      - NEO4J_dbms_security_procedures_unrestricted=gds.*
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:7474 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  backend:
+    build: .
+    environment:
+      - NEO4J_URI=bolt://neo4j:7687
+      - NEO4J_USER=neo4j
+      - NEO4J_PASSWORD=${NEO4J_PASSWORD:-change-me}
+      - NEO4J_DATABASE=neo4j
+      - JWT_SECRET=${JWT_SECRET:-replace-with-a-long-random-string}
+      - ANALYTICS_ENGINE=${ANALYTICS_ENGINE:-auto}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-change-me}
+      - INVESTIGATOR_PASSWORD=${INVESTIGATOR_PASSWORD:-change-me}
+      - VIEWER_PASSWORD=${VIEWER_PASSWORD:-change-me}
+    ports:
+      - "8000:8000"
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
