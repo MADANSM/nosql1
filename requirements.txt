@@ -1,0 +1,12 @@
+# Runtime dependencies for Vercel deployment (FastAPI serverless function).
+# Local development and tests use backend/requirements.txt.
+fastapi>=0.110,<1.0
+pydantic>=2.6,<3
+pydantic-settings>=2.2,<3
+neo4j>=5.15,<7
+PyJWT>=2.8,<3
+python-dotenv>=1.0
+certifi>=2024.0
+networkx>=3.2
+matplotlib>=3.8
+reportlab>=4.0

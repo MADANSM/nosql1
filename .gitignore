@@ -16,3 +16,4 @@ frontend/dist/
 # build and editor files
 *.log
 .DS_Store
+.vercel

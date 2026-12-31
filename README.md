@@ -141,6 +141,24 @@ docker compose exec backend python ../database/load_sample_data.py
 
 The compose file starts Neo4j 5.26 (community edition) and the backend on port 8000.
 
+### Deploy on Vercel
+
+This repository includes `vercel.json`, `api/index.py`, and root `requirements.txt` so the Vite React
+frontend (`frontend/dist`) and FastAPI backend (`/api/*`) deploy together as one Vercel project.
+
+1. Import the repository on Vercel and give the project a lowercase name (for example `nosql`).
+2. Leave the **Root Directory** at the repository root (`.`). `vercel.json` handles installing and building `frontend/` and routing `/api/*` to `api/index.py`.
+3. Add these **Environment Variables** in Vercel Project Settings (use a hosted Neo4j database such as Neo4j AuraDB):
+   - `NEO4J_URI` (e.g. `neo4j+s://<id>.databases.neo4j.io`)
+   - `NEO4J_USER` (typically `neo4j`)
+   - `NEO4J_PASSWORD`
+   - `NEO4J_DATABASE` (typically `neo4j`)
+   - `JWT_SECRET` (a long random string)
+   - `ANALYTICS_ENGINE=networkx` (recommended unless your Neo4j instance has GDS enabled)
+   - Optional: `ADMIN_PASSWORD`, `INVESTIGATOR_PASSWORD`, `VIEWER_PASSWORD`
+4. Load the schema and synthetic sample data into your hosted Neo4j instance once using `python database/load_sample_data.py` with your local `.env` pointing at that AuraDB instance.
+5. Deploy. After deployment, check `https://<your-app>.vercel.app/api/health`.
+
 ### Graph Data Science
 
 Centrality and community detection run on **GDS** when the plugin is installed and on **NetworkX** otherwise
